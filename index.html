@@ -118,7 +118,15 @@
   .bar input:focus{ border-color:var(--blue); }
   .bar .count{ font-size:13px; color:#6c7d90; }
 
-  .shelf{ display:grid; gap:18px; grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr)); }
+  .shelf{
+    display:grid; gap:18px; grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));
+    max-height:70vh; overflow-y:auto; overscroll-behavior:contain;
+    padding:4px 12px 14px 4px; scrollbar-width:thin; scrollbar-color:#cbd9e6 transparent;
+  }
+  .shelf::-webkit-scrollbar{ width:8px; }
+  .shelf::-webkit-scrollbar-thumb{ background:#cbd9e6; border-radius:4px; }
+  .shelf::-webkit-scrollbar-track{ background:transparent; }
+  .shelf:focus-visible{ outline:3px solid var(--blue); outline-offset:4px; border-radius:14px; }
   .shelf h2{ font-family:"Fredoka",sans-serif; font-size:22px; margin:0 0 4px; }
   .shelf .note{ font-size:14px; color:#6c7d90; margin:0 0 10px; }
   @keyframes rise{ from{ opacity:0; transform:translateY(10px); } to{ opacity:1; transform:translateY(0); } }
@@ -242,7 +250,7 @@
     <span class="count" id="count">reading&hellip;</span>
   </div>
 
-  <div class="shelf" id="shelf"></div>
+  <div class="shelf" id="shelf" tabindex="0" aria-label="The stories"></div>
   <p class="empty" id="empty" hidden>Nothing here by that name. Try another word.</p>
 </main>
 
