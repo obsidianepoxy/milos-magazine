@@ -19,5 +19,16 @@
     "minutes": 5,
     "file": "stories/2026-12-30-night/index.html",
     "theme": "storm-glass"
+  },
+  {
+    "title": "Milo's Adventures, Chapter Two: The Voice That Knew the Address",
+    "slot": "night",
+    "kind": "serial",
+    "chapter": 2,
+    "blurb": "The jar marked do-not-open keeps its appointment at seven o'clock on the bridge, and what comes out of it is not weather: a small voice that knows the way to Milo's stand, and a stamp that lets a parcel go the other way.",
+    "date": "2026-12-30",
+    "minutes": 17,
+    "file": "stories/2026-12-30-night-2/index.html",
+    "theme": "violet-voice"
   }
 ]

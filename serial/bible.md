@@ -27,3 +27,19 @@ Keep this short. Every chapter reads this file and the chapter before it, and ap
 - Milo never gets hurt badly. The town never panics; it gossips.
 - One evening, one parcel, one thing that gets out of hand, one clever fix. Chapter ends on a hook.
 - Every chapter names a day and a time. Time moves forward.
+
+## Ch 2 — The Voice That Knew the Address (Wednesday, 7 p.m.)
+- Milo kept the second jar shut all day, went down to the library on the low side of town, and Miss Quill (the librarian)
+  read him *A Careful Book of Jars*: a jar sealed in a hurry is sealed for an hour, and the label is a diary, not a warning.
+- At seven o'clock on the bridge the lid turned by itself and out came a small voice — no bigger than a bee — saying
+  "Milo — the stand on the hill — tonight." It went through every ear in Pellin and a parcel appeared on every step in town.
+- Each of those parcels held a jar with something the person had lost: Dora the baker got the smell of her mother's
+  kitchen; Mr Fenn the chemist got his own laugh from before he was ill; Miss Quill got her father turning a newspaper page.
+- Milo understood: the voice was a call, and it had never once been answered. He sat on the step of the stand and said
+  "Here. I'm here." The voice went back into the jar and stopped.
+- Inside the empty jar: a postage stamp (the first ever, drawn with a hill and the stand) and a line in the round hand:
+  "Now you know where the counter is. Your turn."
+- Milo wrote his first letter back ("Dear whoever is on the other side of the counter, you could have knocked"),
+  stamped it, and left it on the counter. On Thursday at 6 a.m. the envelope was gone; in its place a short sharpened
+  pencil, and a scrap of brown paper: "THURSDAY. 7 P.M. — BRING THE PENCIL."
+- Unresolved: who takes the letters; what the pencil is for; the sender has now asked for a reply at Thursday 7 p.m.
