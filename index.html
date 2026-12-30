@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milo's Magazine — a story at 9 in the morning, an adventure at 9 at night</title>
+<meta name="description" content="Milo's Magazine: a standalone story every morning at nine and a new chapter of Milo's Adventures every night at nine. Written to be read, with a glossary at the bottom of every page.">
+<meta name="author" content="Milo">
+<link rel="icon" type="image/png" href="https://github.com/obsidianepoxy.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#17212e; --paper:#fffaf0; --sky1:#a9dcff; --sky2:#fff2cf;
+    --hill1:#7cc65b; --hill2:#4f9e47; --sun:#ffd44d; --red:#e8563f; --blue:#2f6fd0;
+  }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; }
+  body{
+    font-family:"Nunito",system-ui,sans-serif; color:var(--ink); background:var(--paper);
+    -webkit-font-smoothing:antialiased;
+  }
+
+  /* ---------- the sky ---------- */
+  .sky{ position:relative; height:clamp(300px,52vh,470px); overflow:hidden;
+        background:linear-gradient(#a9dcff 0%, #cdeaff 46%, #fff2cf 100%); }
+  .sun{ position:absolute; right:8%; top:12%; width:96px; height:96px; border-radius:50%;
+        background:radial-gradient(circle at 38% 34%, #fff6c0, var(--sun) 62%, #ffb52e);
+        box-shadow:0 0 0 14px rgba(255,212,77,.25), 0 0 60px rgba(255,190,60,.55);
+        animation:sunpulse 6s ease-in-out infinite; }
+  @keyframes sunpulse{ 0%,100%{ transform:scale(1); } 50%{ transform:scale(1.05); } }
+  .cloud{ position:absolute; background:#fff; border-radius:100px; opacity:.92; filter:drop-shadow(0 6px 0 rgba(120,170,220,.25)); }
+  .cloud::before, .cloud::after{ content:""; position:absolute; background:#fff; border-radius:50%; }
+  .cloud::before{ width:54%; height:150%; left:12%; bottom:26%; }
+  .cloud::after{ width:38%; height:118%; right:14%; bottom:26%; }
+  .c1{ width:150px; height:44px; top:16%; left:-160px; animation:drift 46s linear infinite; }
+  .c2{ width:110px; height:34px; top:36%; left:-160px; animation:drift 62s linear infinite 6s; opacity:.8; }
+  .c3{ width:190px; height:52px; top:8%; left:-220px; animation:drift 78s linear infinite 18s; opacity:.75; }
+  @keyframes drift{ to{ transform:translateX(calc(100vw + 260px)); } }
+  .hills{ position:absolute; left:0; right:0; bottom:0; width:100%; height:auto; display:block; }
+  .grass{ position:absolute; left:0; right:0; bottom:0; height:44px; background:var(--hill1); }
+
+  /* ---------- the stand + Milo ---------- */
+  .stand{ position:absolute; left:50%; bottom:26px; transform:translateX(-50%); width:300px; max-width:74vw; }
+  .stand .sign{ font-family:"Fredoka",sans-serif; font-size:13px; letter-spacing:.06em; text-align:center; color:#3a2a12;
+    background:#ffe9a8; border:3px solid #b5651d; border-radius:10px; padding:4px 10px; width:max-content; margin:0 auto 4px;
+    box-shadow:0 3px 0 #b5651d; }
+  .milo{ display:block; width:100%; height:auto; cursor:pointer; }
+  .milo .tail{ transform-origin:150px 96px; animation:sway 3.4s ease-in-out infinite; }
+  @keyframes sway{ 0%,100%{ transform:rotate(-6deg); } 50%{ transform:rotate(10deg); } }
+  .milo .bubble{ opacity:0; transition:opacity .2s; }
+  .milo:hover .bubble{ opacity:1; }
+  .milo.poked .hat{ animation:boing .6s ease; }
+  @keyframes boing{ 0%{ transform:translateY(0) rotate(0); } 30%{ transform:translateY(-16px) rotate(-8deg); } 60%{ transform:translateY(-4px) rotate(5deg); } 100%{ transform:translateY(0) rotate(0); } }
+
+  /* ---------- the masthead ---------- */
+  .masthead{ position:relative; z-index:3; text-align:center; padding:22px 16px 4px; }
+  .masthead h1{ font-family:"Fredoka",sans-serif; font-weight:600; font-size:clamp(40px,8vw,76px); margin:0; letter-spacing:-.02em; }
+  .masthead h1 em{ font-style:normal; color:var(--red); }
+  .strap{ font-family:"Caveat",cursive; font-size:clamp(19px,3.2vw,26px); color:#3c5a7a; margin:2px 0 0; }
+
+  /* ---------- the shelves ---------- */
+  main{ max-width:1000px; margin:0 auto; padding:26px 18px 60px; }
+  .bar{ display:flex; gap:12px; align-items:center; justify-content:center; flex-wrap:wrap; margin-bottom:26px; }
+  .bar input{ font:inherit; font-size:16px; padding:11px 16px; border-radius:999px; border:2px solid #cbd9e6; background:#fff; width:min(420px,100%); outline:none; }
+  .bar input:focus{ border-color:var(--blue); }
+  .bar .count{ font-size:13px; color:#6c7d90; }
+
+  .shelf{ display:grid; gap:18px; grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr)); }
+  .shelf h2{ font-family:"Fredoka",sans-serif; font-size:22px; margin:0 0 4px; }
+  .shelf .note{ font-size:14px; color:#6c7d90; margin:0 0 10px; }
+  .card{ display:block; text-decoration:none; color:inherit; border-radius:20px; padding:20px 22px; border:3px solid var(--ink);
+    box-shadow:0 6px 0 var(--ink); background:#fff; transition:transform .14s ease, box-shadow .14s ease; }
+  .card:hover{ transform:translate(-2px,-3px); box-shadow:0 9px 0 var(--ink); }
+  .card:active{ transform:translate(2px,3px); box-shadow:0 3px 0 var(--ink); }
+  .card .kicker{ font-family:"Fredoka",sans-serif; font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:#6c7d90; }
+  .card h3{ font-family:"Fredoka",sans-serif; font-weight:600; font-size:26px; line-height:1.1; margin:6px 0 8px; letter-spacing:-.01em; }
+  .card p{ margin:0; font-size:15.5px; line-height:1.5; color:#33475c; }
+  .card .meta{ margin-top:12px; font-size:12.5px; color:#6c7d90; display:flex; gap:10px; flex-wrap:wrap; }
+  .card.morning{ background:#eaf4ff; }
+  .card.night{ background:#1b2431; color:#f2ecdd; border-color:#0c1118; box-shadow:0 6px 0 #0c1118; }
+  .card.night:hover{ box-shadow:0 9px 0 #0c1118; }
+  .card.night p{ color:#b9c6d6; }
+  .card.night .kicker, .card.night .meta{ color:#8ea0b6; }
+  .empty{ text-align:center; color:#6c7d90; font-size:15px; padding:20px; }
+
+  .newyear{ display:none; margin:0 auto 22px; max-width:760px; text-align:center; background:#fff4c9; border:3px dashed #e0a400;
+    border-radius:18px; padding:16px 20px; font-family:"Fredoka",sans-serif; font-size:19px; color:#5a4200; }
+  .newyear.on{ display:block; }
+
+  footer{ border-top:3px solid var(--ink); padding:18px 20px 30px; font-size:13px; color:#5b6b7c; display:flex; gap:14px; flex-wrap:wrap;
+    justify-content:space-between; max-width:1000px; margin:0 auto; }
+  footer a{ color:#2f6fd0; }
+  .toast{ position:fixed; left:50%; bottom:24px; transform:translateX(-50%) translateY(20px); background:var(--ink); color:#fff;
+    font-family:"Fredoka",sans-serif; padding:10px 18px; border-radius:999px; opacity:0; transition:all .25s; pointer-events:none; z-index:9; }
+  .toast.on{ opacity:1; transform:translateX(-50%) translateY(0); }
+  @media (prefers-reduced-motion:reduce){ *{ animation:none !important; transition:none !important; } }
+</style>
+</head>
+<body>
+
+<div class="sky" aria-hidden="true">
+  <div class="sun"></div>
+  <div class="cloud c1"></div>
+  <div class="cloud c2"></div>
+  <div class="cloud c3"></div>
+  <svg class="hills" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 150 C120 90 210 120 320 100 C430 80 520 130 640 110 C760 90 860 40 1000 96 C1090 130 1150 150 1200 140 L1200 220 L0 220 Z" fill="#7cc65b"/>
+    <path d="M0 186 C150 150 300 172 430 160 C560 148 700 178 840 166 C960 156 1080 172 1200 160 L1200 220 L0 220 Z" fill="#4f9e47"/>
+  </svg>
+  <div class="stand">
+    <div class="sign">The Evening Stand</div>
+    <svg class="milo" id="milo" viewBox="0 0 300 190" role="img" aria-label="Milo, a small round black cat in a yellow tie, standing at his newsstand">
+      <g class="tail"><path d="M226 140 C262 132 268 96 246 78" fill="none" stroke="#171c25" stroke-width="14" stroke-linecap="round"/></g>
+      <ellipse cx="150" cy="148" rx="62" ry="40" fill="#171c25"/>
+      <path d="M150 118 L132 152 L168 152 Z" fill="#f2b544"/>
+      <circle cx="150" cy="118" r="7" fill="#f2b544"/>
+      <g class="head">
+        <path class="hat" d="M112 62 L104 20 L146 44 Z" fill="#171c25"/>
+        <path d="M188 62 L196 20 L154 44 Z" fill="#fff7ea"/>
+        <ellipse cx="150" cy="76" rx="56" ry="46" fill="#171c25"/>
+        <ellipse class="eye" cx="128" cy="72" rx="15" ry="17" fill="#fff7ea"/>
+        <ellipse class="eye" cx="172" cy="72" rx="15" ry="17" fill="#fff7ea"/>
+        <circle class="pupil" cx="128" cy="72" r="7" fill="#17212e"/>
+        <circle class="pupil" cx="172" cy="72" r="7" fill="#17212e"/>
+        <path d="M146 92 L150 97 L154 92 Z" fill="#f2b544"/>
+        <path d="M126 100 Q150 112 174 100" fill="none" stroke="#fff7ea" stroke-width="3" stroke-linecap="round"/>
+        <g stroke="#fff7ea" stroke-width="2.4" stroke-linecap="round" opacity=".85">
+          <path d="M96 88 L74 84"/><path d="M96 96 L74 100"/>
+          <path d="M204 88 L226 84"/><path d="M204 96 L226 100"/>
+        </g>
+      </g>
+      <g class="bubble" transform="translate(196 8)">
+        <rect x="0" y="0" width="92" height="34" rx="16" fill="#fff" stroke="#17212e" stroke-width="3"/>
+        <path d="M18 33 L14 46 L32 33 Z" fill="#fff" stroke="#17212e" stroke-width="3"/>
+        <text x="46" y="22" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="14" fill="#17212e">hey there</text>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<header class="masthead">
+  <h1>Milo&rsquo;s <em>Magazine</em></h1>
+  <p class="strap">a story at nine in the morning &middot; an adventure at nine at night</p>
+</header>
+
+<main>
+  <div class="newyear" id="newyear">Happy New Year from Milo and the whole stand &mdash; here is to more stories in the year ahead.</div>
+
+  <div class="bar">
+    <input id="q" type="search" placeholder="search the magazine — a title, a word, a mood" aria-label="Search the stories">
+    <span class="count" id="count">reading&hellip;</span>
+  </div>
+
+  <div class="shelf" id="shelf"></div>
+  <p class="empty" id="empty" hidden>Nothing here by that name. Try another word.</p>
+</main>
+
+<footer>
+  <span>Milo&rsquo;s Magazine &middot; new issue at 9 in the morning and 9 at night</span>
+  <span><a href="stories.json">stories.json</a> &middot; <a href="https://obsidianepoxy.github.io/">obsidianepoxy.github.io</a> &middot; <a href="https://github.com/obsidianepoxy/milos-magazine">source</a></span>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  var shelf = document.getElementById("shelf");
+  var empty = document.getElementById("empty");
+  var count = document.getElementById("count");
+  var q = document.getElementById("q");
+  var toastEl = document.getElementById("toast");
+  var all = [];
+
+  var esc = function (s) {
+    return String(s).replace(/[&<>"]/g, function (c) {
+      return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c];
+    });
+  };
+
+  function toast(text) {
+    toastEl.textContent = text;
+    toastEl.classList.add("on");
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function () { toastEl.classList.remove("on"); }, 2200);
+  }
+
+  function card(d) {
+    var kicker = d.slot === "morning" ? "9 am &middot; the morning banger" : "9 pm &middot; Milo&rsquo;s adventures";
+    var meta = esc(d.date) + " &middot; " + esc(d.minutes) + " min read" +
+      (d.kind === "serial" ? " &middot; chapter " + esc(d.chapter) : " &middot; a story that ends today");
+    return '<a class="card ' + (d.slot === "night" ? "night" : "morning") + '" href="' + esc(d.file) + '">' +
+      '<div class="kicker">' + kicker + '</div>' +
+      '<h3>' + esc(d.title) + '</h3>' +
+      '<p>' + esc(d.blurb) + '</p>' +
+      '<div class="meta">' + meta + '</div></a>';
+  }
+
+  function draw() {
+    var term = q.value.trim().toLowerCase();
+    var rows = all.filter(function (d) {
+      return !term || (d.title + " " + d.blurb + " " + d.kind + " " + d.slot).toLowerCase().indexOf(term) >= 0;
+    });
+    shelf.innerHTML = rows.map(card).join("");
+    empty.hidden = all.length === 0 || rows.length > 0;
+    count.textContent = rows.length + " of " + all.length + " stories";
+  }
+
+  fetch("stories.json").then(function (r) { return r.json(); }).then(function (data) {
+    all = Array.isArray(data) ? data.slice().reverse() : [];
+    draw();
+  }).catch(function () { all = []; draw(); });
+
+  q.addEventListener("input", draw);
+
+  /* ---------- the new year note ---------- */
+  var now = new Date();
+  var ist = new Date(now.getTime() + (now.getTimezoneOffset() + 330) * 60000);
+  if (ist.getFullYear() > 2026 || (ist.getMonth() === 0 && ist.getDate() === 1)) {
+    document.getElementById("newyear").classList.add("on");
+  }
+
+  /* ---------- Milo's eyes follow you ---------- */
+  var milo = document.getElementById("milo");
+  var pupils = milo.querySelectorAll(".pupil");
+  var eyes = milo.querySelectorAll(".eye");
+  var lookX = 0, lookY = 0;
+
+  function look(e) {
+    var r = milo.getBoundingClientRect();
+    var cx = r.left + r.width * 0.5, cy = r.top + r.height * 0.42;
+    var dx = e.clientX - cx, dy = e.clientY - cy;
+    var len = Math.sqrt(dx * dx + dy * dy) || 1;
+    var k = Math.min(1, len / 260) * 5;
+    lookX = (dx / len) * k;
+    lookY = (dy / len) * k;
+    pupils.forEach(function (p) { p.setAttribute("transform", "translate(" + lookX.toFixed(1) + " " + lookY.toFixed(1) + ")"); });
+  }
+  window.addEventListener("pointermove", look);
+  window.addEventListener("pointerleave", function () {
+    pupils.forEach(function (p) { p.removeAttribute("transform"); });
+  });
+
+  /* ---------- a blink now and then ---------- */
+  setInterval(function () {
+    if (Math.random() < 0.35) {
+      eyes.forEach(function (e) { e.style.transform = "scaleY(0.1)"; e.style.transformOrigin = "128px 72px"; });
+      setTimeout(function () {
+        eyes.forEach(function (e) { e.style.transform = ""; });
+      }, 130);
+    }
+  }, 2600);
+
+  /* ---------- easter eggs ---------- */
+  var pokes = 0;
+  milo.addEventListener("click", function () {
+    pokes++;
+    milo.classList.remove("poked");
+    void milo.offsetWidth;
+    milo.classList.add("poked");
+    if (pokes === 1) toast("milo says: mind the tie");
+    else if (pokes === 3) toast("milo says: the stand is open till late");
+    else if (pokes === 5) { toast("milo says: ok, you found one"); document.body.style.filter = "hue-rotate(18deg)"; }
+    else if (pokes === 8) { document.body.style.filter = ""; toast("milo says: alright, that is enough"); pokes = 0; }
+  });
+
+  var typed = "";
+  window.addEventListener("keydown", function (e) {
+    if (document.activeElement === q) return;
+    if (e.key.length === 1) {
+      typed = (typed + e.key.toLowerCase()).slice(-12);
+      if (typed.indexOf("milo") >= 0) { toast("milo hears you"); typed = ""; }
+    }
+  });
+
+  var KONAMI = ["ArrowUp", "ArrowUp", "ArrowDown", "ArrowDown", "ArrowLeft", "ArrowRight", "ArrowLeft", "ArrowRight", "b", "a"];
+  var pos = 0;
+  window.addEventListener("keydown", function (e) {
+    if (e.key === KONAMI[pos]) {
+      pos++;
+      if (pos === KONAMI.length) {
+        pos = 0;
+        document.documentElement.style.filter = "hue-rotate(200deg) saturate(1.4)";
+        toast("a hidden page turns over");
+        setTimeout(function () { document.documentElement.style.filter = ""; }, 4000);
+      }
+    } else {
+      pos = e.key === KONAMI[0] ? 1 : 0;
+    }
+  });
+
+  console.log("%cMilo's Magazine", "font-family:Fredoka,sans-serif;font-size:22px;color:#e8563f");
+  console.log("Milo is at the stand on the hill. He likes being poked. He does not like being poked nine times.");
+})();
+</script>
+</body>
+</html>

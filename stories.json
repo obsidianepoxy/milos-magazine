@@ -1,0 +1,23 @@
+[
+  {
+    "title": "The Vending Machine That Sold Tomorrow",
+    "slot": "morning",
+    "kind": "standalone",
+    "blurb": "A blue machine turns up on Platform 3 that takes no coins — only something you would miss. Noor pays with a hair clip and gets a bus ticket for a day that has not happened yet.",
+    "date": "2026-12-30",
+    "minutes": 6,
+    "file": "stories/2026-12-30-morning/index.html",
+    "theme": "blue-ticket"
+  },
+  {
+    "title": "Milo's Adventures, Chapter One: The Weather in a Jar",
+    "slot": "night",
+    "kind": "serial",
+    "chapter": 1,
+    "blurb": "A parcel with no stamps arrives at the newsstand on Marrow Hill, addressed to Milo and marked tonight. Inside is Tuesday's weather, and the lid is not quite on.",
+    "date": "2026-12-30",
+    "minutes": 5,
+    "file": "stories/2026-12-30-night/index.html",
+    "theme": "storm-glass"
+  }
+]
