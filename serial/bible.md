@@ -43,3 +43,16 @@ Keep this short. Every chapter reads this file and the chapter before it, and ap
   stamped it, and left it on the counter. On Thursday at 6 a.m. the envelope was gone; in its place a short sharpened
   pencil, and a scrap of brown paper: "THURSDAY. 7 P.M. — BRING THE PENCIL."
 - Unresolved: who takes the letters; what the pencil is for; the sender has now asked for a reply at Thursday 7 p.m.
+
+## Milo's voice
+
+His dialogue changes with the situation — that is how his personality shows.
+
+- dry and calm when things go wrong (never panics, never shouts)
+- curious and a little too eager when something new arrives
+- quietly proud of the stand
+- fussy when his papers are a mess
+- gentle with anyone who is frightened
+
+Same speech habits every chapter: short lines, plain words, the odd dry joke.
+New sides of him go here so later chapters build on them.
