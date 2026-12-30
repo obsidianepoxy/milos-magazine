@@ -24,6 +24,9 @@
   .recap{ font-family:"Fraunces",serif; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--lamp); margin:0 0 12px; }
   h1{ font-family:"Fraunces",serif; font-weight:600; font-size:clamp(32px,5.6vw,50px); line-height:1.06; letter-spacing:-.015em; margin:0 0 10px; }
   .byline{ font-family:"Fraunces",serif; font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:var(--soft); margin:0 0 26px; padding-bottom:18px; border-bottom:1px solid var(--rule); }
+  .art{ margin:0 0 26px; }
+  .art svg{ display:block; width:100%; max-width:420px; height:auto; animation:float 7s ease-in-out infinite; }
+  @keyframes float{ 0%,100%{ transform:translateY(0); } 50%{ transform:translateY(-6px); } }
   article p{ margin:0 0 20px; }
   article p:first-of-type::first-letter{ float:left; font-family:"Fraunces",serif; font-size:74px; line-height:.82; padding:6px 10px 0 0; color:var(--lamp); }
   h2{ font-family:"Fraunces",serif; font-weight:600; font-size:26px; margin:38px 0 14px; letter-spacing:-.01em; color:var(--jar); }
@@ -54,6 +57,26 @@
   <p class="recap">Chapter one</p>
   <h1>The Weather in a Jar</h1>
   <p class="byline">Night issue &middot; 30 December 2026 &middot; about 5 minutes</p>
+
+  <figure class="art" aria-label="An abstract drawing of a jar with a small storm in it">
+    <svg viewBox="0 0 300 120" role="img" aria-hidden="true">
+      <rect x="16" y="24" width="86" height="80" rx="14" fill="#8fd7ff" opacity=".14"/>
+      <rect x="16" y="24" width="86" height="80" rx="14" fill="none" stroke="#8fd7ff" stroke-width="3"/>
+      <rect x="34" y="14" width="50" height="14" rx="5" fill="#8fd7ff"/>
+      <circle cx="46" cy="60" r="13" fill="#8fd7ff" opacity=".75"/>
+      <circle cx="62" cy="54" r="16" fill="#8fd7ff" opacity=".85"/>
+      <circle cx="78" cy="62" r="11" fill="#8fd7ff" opacity=".7"/>
+      <path d="M58 66 l-8 16 h9 l-6 16" fill="none" stroke="#f2b544" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <g stroke="#8fd7ff" stroke-width="2.4" stroke-linecap="round" opacity=".7">
+        <path d="M34 84 v8"/><path d="M48 88 v8"/><path d="M62 84 v8"/><path d="M76 88 v8"/>
+      </g>
+      <path d="M138 78 q22 -26 44 0 q22 26 44 0" fill="none" stroke="#f2b544" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+      <circle cx="252" cy="34" r="16" fill="#f2b544" opacity=".85"/>
+      <circle cx="258" cy="28" r="14" fill="#131a24"/>
+      <circle cx="152" cy="26" r="2.6" fill="#e8e3d5"/><circle cx="196" cy="46" r="2.2" fill="#e8e3d5"/>
+      <circle cx="230" cy="14" r="2" fill="#e8e3d5"/>
+    </svg>
+  </figure>
 
   <article>
     At six o'clock the sun went down behind Marrow Hill, and the town of Pellin put its lights on one window at a time, the way a person puts on a coat.

@@ -23,6 +23,9 @@
   main{ max-width:720px; margin:0 auto; padding:34px 22px 70px; }
   h1{ font-family:"Fraunces",serif; font-weight:600; font-size:clamp(34px,6vw,54px); line-height:1.05; letter-spacing:-.015em; margin:0 0 10px; }
   .byline{ font-family:"Fraunces",serif; font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:var(--soft); margin:0 0 26px; padding-bottom:18px; border-bottom:1px solid var(--rule); }
+  .art{ margin:0 0 26px; }
+  .art svg{ display:block; width:100%; max-width:420px; height:auto; animation:float 6s ease-in-out infinite; }
+  @keyframes float{ 0%,100%{ transform:translateY(0); } 50%{ transform:translateY(-6px); } }
   article p{ margin:0 0 20px; }
   article p:first-of-type::first-letter{ float:left; font-family:"Fraunces",serif; font-size:74px; line-height:.82; padding:6px 10px 0 0; color:var(--blue); }
   h2{ font-family:"Fraunces",serif; font-weight:600; font-size:26px; margin:38px 0 14px; letter-spacing:-.01em; }
@@ -52,6 +55,22 @@
 <main>
   <h1>The Vending Machine That Sold Tomorrow</h1>
   <p class="byline">Morning issue &middot; 30 December 2026 &middot; about 6 minutes</p>
+
+  <figure class="art" aria-label="An abstract drawing of a blue machine and a ticket">
+    <svg viewBox="0 0 300 120" role="img" aria-hidden="true">
+      <rect x="14" y="18" width="86" height="86" rx="12" fill="#1f4e8c"/>
+      <rect x="26" y="30" width="62" height="30" rx="6" fill="#e4ecf7"/>
+      <circle cx="42" cy="76" r="7" fill="#ffd44d"/>
+      <rect x="56" y="70" width="32" height="12" rx="6" fill="#e4ecf7" opacity=".8"/>
+      <rect x="120" y="44" width="76" height="34" rx="5" fill="#fff" stroke="#1f4e8c" stroke-width="3"/>
+      <path d="M132 54 h34 M132 64 h22" stroke="#1f4e8c" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="230" cy="56" r="17" fill="#e0662a"/>
+      <path d="M230 40 q7 -8 14 -4 q-6 7 -14 4" fill="#4f9e47"/>
+      <path d="M196 96 q22 -18 44 0 q22 18 44 0" fill="none" stroke="#1f4e8c" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+      <circle cx="272" cy="30" r="5" fill="#ffd44d"/>
+      <circle cx="104" cy="14" r="3" fill="#e0662a" opacity=".7"/>
+    </svg>
+  </figure>
 
   <article>
     Nobody had put a vending machine on Platform 3. Noor was sure of it, the way you are sure about the shape of your own street. She had walked past that bench every school day for two years, and it had only ever had a bench on it.

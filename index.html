@@ -38,6 +38,10 @@
   .c2{ width:110px; height:34px; top:36%; left:-160px; animation:drift 62s linear infinite 6s; opacity:.8; }
   .c3{ width:190px; height:52px; top:8%; left:-220px; animation:drift 78s linear infinite 18s; opacity:.75; }
   @keyframes drift{ to{ transform:translateX(calc(100vw + 260px)); } }
+  .sparkles{ position:absolute; inset:0; width:100%; height:100%; }
+  .sp{ animation:twinkle 4.5s ease-in-out infinite; }
+  .s1{ animation-delay:0s; } .s2{ animation-delay:1.1s; } .s3{ animation-delay:2.2s; } .s4{ animation-delay:3s; } .s5{ animation-delay:1.7s; }
+  @keyframes twinkle{ 0%,100%{ opacity:.25; transform:scale(.8); } 50%{ opacity:.95; transform:scale(1.3); } }
   .hills{ position:absolute; left:0; right:0; bottom:0; width:100%; height:auto; display:block; }
   .grass{ position:absolute; left:0; right:0; bottom:0; height:44px; background:var(--hill1); }
 
@@ -47,8 +51,14 @@
     background:#ffe9a8; border:3px solid #b5651d; border-radius:10px; padding:4px 10px; width:max-content; margin:0 auto 4px;
     box-shadow:0 3px 0 #b5651d; }
   .milo{ display:block; width:100%; height:auto; cursor:pointer; }
-  .milo .tail{ transform-origin:150px 96px; animation:sway 3.4s ease-in-out infinite; }
-  @keyframes sway{ 0%,100%{ transform:rotate(-6deg); } 50%{ transform:rotate(10deg); } }
+  .milo .tail{ transform-origin:198px 166px; animation:sway 3.2s ease-in-out infinite; }
+  @keyframes sway{ 0%,100%{ transform:rotate(-7deg); } 50%{ transform:rotate(9deg); } }
+  .milo .head{ transform-origin:150px 120px; animation:breathe 4.6s ease-in-out infinite; }
+  @keyframes breathe{ 0%,100%{ transform:translateY(0) rotate(0deg); } 50%{ transform:translateY(-3px) rotate(-1deg); } }
+  .milo .bowtie{ transform-origin:150px 133px; animation:breathe 4.6s ease-in-out infinite; }
+  .milo .ear-l{ transform-origin:118px 60px; }
+  .milo:hover .ear-l{ animation:twitch .5s ease; }
+  @keyframes twitch{ 0%,100%{ transform:rotate(0); } 40%{ transform:rotate(-12deg); } }
   .milo .bubble{ opacity:0; transition:opacity .2s; }
   .milo:hover .bubble{ opacity:1; }
   .milo.poked .hat{ animation:boing .6s ease; }
@@ -70,7 +80,8 @@
   .shelf{ display:grid; gap:18px; grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr)); }
   .shelf h2{ font-family:"Fredoka",sans-serif; font-size:22px; margin:0 0 4px; }
   .shelf .note{ font-size:14px; color:#6c7d90; margin:0 0 10px; }
-  .card{ display:block; text-decoration:none; color:inherit; border-radius:20px; padding:20px 22px; border:3px solid var(--ink);
+  @keyframes rise{ from{ opacity:0; transform:translateY(10px); } to{ opacity:1; transform:translateY(0); } }
+  .card{ animation:rise .4s ease both; display:block; text-decoration:none; color:inherit; border-radius:20px; padding:20px 22px; border:3px solid var(--ink);
     box-shadow:0 6px 0 var(--ink); background:#fff; transition:transform .14s ease, box-shadow .14s ease; }
   .card:hover{ transform:translate(-2px,-3px); box-shadow:0 9px 0 var(--ink); }
   .card:active{ transform:translate(2px,3px); box-shadow:0 3px 0 var(--ink); }
@@ -105,36 +116,60 @@
   <div class="cloud c1"></div>
   <div class="cloud c2"></div>
   <div class="cloud c3"></div>
+  <svg class="sparkles" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true">
+    <g fill="#fff8d6">
+      <circle class="sp s1" cx="180" cy="70" r="3"/>
+      <circle class="sp s2" cx="360" cy="130" r="2.4"/>
+      <circle class="sp s3" cx="560" cy="50" r="3.4"/>
+      <circle class="sp s4" cx="760" cy="120" r="2.6"/>
+      <circle class="sp s5" cx="980" cy="60" r="3"/>
+      <circle class="sp s2" cx="1090" cy="190" r="2.2"/>
+      <circle class="sp s1" cx="90" cy="210" r="2.2"/>
+      <circle class="sp s3" cx="660" cy="220" r="2"/>
+    </g>
+  </svg>
   <svg class="hills" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
     <path d="M0 150 C120 90 210 120 320 100 C430 80 520 130 640 110 C760 90 860 40 1000 96 C1090 130 1150 150 1200 140 L1200 220 L0 220 Z" fill="#7cc65b"/>
     <path d="M0 186 C150 150 300 172 430 160 C560 148 700 178 840 166 C960 156 1080 172 1200 160 L1200 220 L0 220 Z" fill="#4f9e47"/>
   </svg>
   <div class="stand">
     <div class="sign">The Evening Stand</div>
-    <svg class="milo" id="milo" viewBox="0 0 300 190" role="img" aria-label="Milo, a small round black cat in a yellow tie, standing at his newsstand">
-      <g class="tail"><path d="M226 140 C262 132 268 96 246 78" fill="none" stroke="#171c25" stroke-width="14" stroke-linecap="round"/></g>
-      <ellipse cx="150" cy="148" rx="62" ry="40" fill="#171c25"/>
-      <path d="M150 118 L132 152 L168 152 Z" fill="#f2b544"/>
-      <circle cx="150" cy="118" r="7" fill="#f2b544"/>
+    <svg class="milo" id="milo" viewBox="0 0 300 200" role="img" aria-label="Milo, a small round black cat in a yellow tie, standing at his newsstand">
+      <g class="tail"><path d="M198 166 C238 172 252 142 230 118" fill="none" stroke="#171c25" stroke-width="13" stroke-linecap="round"/></g>
+      <ellipse cx="150" cy="158" rx="56" ry="36" fill="#171c25"/>
+      <g class="bowtie">
+        <path d="M150 132 L128 120 L128 146 Z" fill="#f2b544"/>
+        <path d="M150 132 L172 120 L172 146 Z" fill="#f2b544"/>
+        <circle cx="150" cy="133" r="7" fill="#ffd45f"/>
+      </g>
       <g class="head">
-        <path class="hat" d="M112 62 L104 20 L146 44 Z" fill="#171c25"/>
-        <path d="M188 62 L196 20 L154 44 Z" fill="#fff7ea"/>
-        <ellipse cx="150" cy="76" rx="56" ry="46" fill="#171c25"/>
-        <ellipse class="eye" cx="128" cy="72" rx="15" ry="17" fill="#fff7ea"/>
-        <ellipse class="eye" cx="172" cy="72" rx="15" ry="17" fill="#fff7ea"/>
-        <circle class="pupil" cx="128" cy="72" r="7" fill="#17212e"/>
-        <circle class="pupil" cx="172" cy="72" r="7" fill="#17212e"/>
-        <path d="M146 92 L150 97 L154 92 Z" fill="#f2b544"/>
-        <path d="M126 100 Q150 112 174 100" fill="none" stroke="#fff7ea" stroke-width="3" stroke-linecap="round"/>
-        <g stroke="#fff7ea" stroke-width="2.4" stroke-linecap="round" opacity=".85">
-          <path d="M96 88 L74 84"/><path d="M96 96 L74 100"/>
-          <path d="M204 88 L226 84"/><path d="M204 96 L226 100"/>
+        <path class="ear-l" d="M112 66 L98 22 L142 48 Z" fill="#171c25"/>
+        <path d="M188 66 L202 22 L158 48 Z" fill="#fff7ea"/>
+        <path d="M114 60 L106 34 L134 50 Z" fill="#ff9db0" opacity=".55"/>
+        <path d="M186 60 L194 34 L166 50 Z" fill="#ffc9d3" opacity=".7"/>
+        <circle cx="150" cy="92" r="49" fill="#171c25"/>
+        <ellipse class="eye" cx="129" cy="90" rx="15" ry="17" fill="#fff7ea"/>
+        <ellipse class="eye" cx="171" cy="90" rx="15" ry="17" fill="#fff7ea"/>
+        <g class="pupils">
+          <circle class="pupil" cx="129" cy="91" r="7.5" fill="#17212e"/>
+          <circle class="pupil" cx="171" cy="91" r="7.5" fill="#17212e"/>
+          <circle class="shine" cx="126" cy="87" r="2.6" fill="#fff"/>
+          <circle class="shine" cx="168" cy="87" r="2.6" fill="#fff"/>
+        </g>
+        <ellipse cx="107" cy="112" rx="9" ry="5.5" fill="#ff9db0" opacity=".45"/>
+        <ellipse cx="193" cy="112" rx="9" ry="5.5" fill="#ff9db0" opacity=".45"/>
+        <path d="M145 104 L155 104 L150 110 Z" fill="#ff9db0"/>
+        <path d="M150 110 Q141 118 134 112" fill="none" stroke="#fff7ea" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M150 110 Q159 118 166 112" fill="none" stroke="#fff7ea" stroke-width="2.6" stroke-linecap="round"/>
+        <g stroke="#fff7ea" stroke-width="2.2" stroke-linecap="round" opacity=".8">
+          <path d="M94 100 L70 96"/><path d="M94 108 L70 112"/>
+          <path d="M206 100 L230 96"/><path d="M206 108 L230 112"/>
         </g>
       </g>
-      <g class="bubble" transform="translate(196 8)">
-        <rect x="0" y="0" width="92" height="34" rx="16" fill="#fff" stroke="#17212e" stroke-width="3"/>
-        <path d="M18 33 L14 46 L32 33 Z" fill="#fff" stroke="#17212e" stroke-width="3"/>
-        <text x="46" y="22" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="14" fill="#17212e">hey there</text>
+      <g class="bubble" transform="translate(198 6)">
+        <rect x="0" y="0" width="94" height="34" rx="17" fill="#fff" stroke="#17212e" stroke-width="3"/>
+        <path d="M18 33 L13 47 L33 33 Z" fill="#fff" stroke="#17212e" stroke-width="3"/>
+        <text x="47" y="22" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="14" fill="#17212e">hey there</text>
       </g>
     </svg>
   </div>
@@ -205,6 +240,7 @@
       return !term || (d.title + " " + d.blurb + " " + d.kind + " " + d.slot).toLowerCase().indexOf(term) >= 0;
     });
     shelf.innerHTML = rows.map(card).join("");
+    Array.prototype.forEach.call(shelf.children, function (el, i) { el.style.animationDelay = (i * 60) + "ms"; });
     empty.hidden = all.length === 0 || rows.length > 0;
     count.textContent = rows.length + " of " + all.length + " stories";
   }
@@ -225,7 +261,7 @@
 
   /* ---------- Milo's eyes follow you ---------- */
   var milo = document.getElementById("milo");
-  var pupils = milo.querySelectorAll(".pupil");
+  var pupils = milo.querySelectorAll(".pupils > circle");
   var eyes = milo.querySelectorAll(".eye");
   var lookX = 0, lookY = 0;
 
@@ -237,7 +273,8 @@
     var k = Math.min(1, len / 260) * 5;
     lookX = (dx / len) * k;
     lookY = (dy / len) * k;
-    pupils.forEach(function (p) { p.setAttribute("transform", "translate(" + lookX.toFixed(1) + " " + lookY.toFixed(1) + ")"); });
+    var t = "translate(" + lookX.toFixed(1) + " " + lookY.toFixed(1) + ")";
+    pupils.forEach(function (p) { p.setAttribute("transform", t); });
   }
   window.addEventListener("pointermove", look);
   window.addEventListener("pointerleave", function () {
