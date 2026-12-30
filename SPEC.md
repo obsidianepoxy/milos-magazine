@@ -9,7 +9,9 @@ Two issues a day, in the same repo.
 
 ## The story
 
-- **Length:** a long read — about 2,500 to 3,500 words (15 to 20 minutes).
+- **Length:** a short, comfortable read — about 1,200 to 1,800 words (6 to 10 minutes). Not longer.
+- **Voice:** plain, natural, unhurried. Casual dialogue that sounds like people talking, punctuation
+  used properly. No stacked similes, no repeated sentence shapes, no roundabout phrasing.
 - **Plain words.** No jargon in the prose. Any word a reader might not know goes in a glossary at the
   bottom of the page, textbook style: the word, then one plain sentence.
 - **9 pm serial only:** open with a one-line "last time" recap so a new reader can join; close with a
