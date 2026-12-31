@@ -56,3 +56,30 @@ His dialogue changes with the situation — that is how his personality shows.
 
 Same speech habits every chapter: short lines, plain words, the odd dry joke.
 New sides of him go here so later chapters build on them.
+
+## Ch 3 — The Front Page of Friday (Thursday, 7 p.m. – 9 p.m., 31 December)
+- Nobody came at 7 p.m. The appointment was with a newspaper: at 7:20 a tied bundle landed on the step — the
+  *Pellin Argus* (the morning paper) for **Friday 1 January 2027**, blank on every page except one line at the top
+  of the front page, in Milo's own handwriting: **PELLIN WAKES TO SNOW**. The hill-and-stand stamp was on the string
+  (a second copy; the first is in the tin with the promises to pay next week).
+- **The pencil's rules:** it writes only the *news*, never a wish. A wish fades as it is written (Milo tried "wins
+  the Christmas draw"; it faded and the pencil wrote "opens at six, as usual"). What is written on the front page of
+  Friday's paper happens on Friday — the pencil finds the news in what is coming and puts it down. "It was not a
+  magic pencil. It was a reporter." **One headline a night.**
+- **The eraser is not included.** The pencil's end is cut clean and flat — the eraser was cut off and is somewhere
+  else, in someone's hand.
+- **The paper fills itself in.** Once the headline is written, the front page prints the whole evening as a report,
+  including Milo (it said the editor of the Evening Stand could not be reached for comment because he was up a
+  ladder; he was). It reported what Milo would do next, and he did it (8:30 p.m., a slice of New Year bread at
+  Dora's).
+- At 8:50 p.m. the snow headline had been **rubbed out** — grey smudge, crumbs on the counter — and under it, in the
+  sender's round hand: **"SOMEBODY IN PELLIN HAS THE ERASER. FIND IT BEFORE I DO. FRIDAY, 7 P.M."**
+  Milo put the paper in the till, the pencil in his tie: "Now I am annoyed."
+- New faces/lines: Miss Quill's rule — "It is not blank, Milo. It is empty. There is a difference." Dora bakes New
+  Year bread. Mr Fenn found the keys he lost in October.
+- Unresolved: who in Pellin holds the eraser and has been using it; whether Friday's snow happens now that the
+  headline is rubbed out; who the sender is on the other side of the counter.
+
+## Milo's voice, more of it (Ch 3)
+- when stood up or made a fool of, dry and sarcastic ("I have been stood up by a newspaper"; "Now I am annoyed").
+- polite to a chemist, and decides what not to say to one.

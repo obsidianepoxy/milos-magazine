@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milo's Adventures, Chapter Three: The Front Page of Friday — Milo’s Magazine</title>
+<meta name="description" content="The note said Thursday, 7 p.m. — bring the pencil. Nobody came. What came up the hill at twenty past seven was a bundle of tomorrow's newspaper, and its front page already had a headline on it.">
+<meta name="author" content="Milo">
+<link rel="icon" type="image/png" href="https://github.com/obsidianepoxy.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night:#101820; --panel:#16212b; --ink:#efe9dc; --soft:#93a2ab; --rule:#24323c;
+    --paper:#f2ecdf; --teal:#6fd6c0; --red:#e2603f;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--night); color:var(--ink); font-family:"Source Serif 4",Georgia,serif; font-size:19px; line-height:1.7; }
+  .masthead{ display:flex; justify-content:space-between; align-items:baseline; gap:12px; padding:14px 22px;
+    border-bottom:1px solid var(--rule); background:linear-gradient(180deg,#15212c,#101820); }
+  .masthead a{ color:var(--ink); text-decoration:none; font-family:"Newsreader",serif; font-size:24px; font-weight:700; letter-spacing:.01em; }
+  .masthead span{ font-family:"Newsreader",serif; font-size:12px; letter-spacing:.22em; text-transform:uppercase; color:var(--soft); }
+  main{ max-width:680px; margin:0 auto; padding:40px 22px 80px; }
+  .recap{ font-family:"Source Serif 4",serif; font-style:italic; font-size:16.5px; line-height:1.55; color:var(--soft);
+    margin:0 0 30px; padding:14px 18px; border-left:3px solid var(--teal); background:rgba(111,214,192,.07); }
+  .chapter{ font-family:"Newsreader",serif; font-size:13px; letter-spacing:.28em; text-transform:uppercase; color:var(--teal); margin:0 0 6px; }
+  h1{ font-family:"Newsreader",serif; font-weight:700; font-size:clamp(34px,7vw,54px); line-height:1.04; letter-spacing:-.01em; margin:0 0 14px; }
+  .byline{ font-family:"Newsreader",serif; font-size:13px; letter-spacing:.18em; text-transform:uppercase; color:var(--soft);
+    margin:0 0 28px; padding-bottom:20px; border-bottom:1px solid var(--rule); }
+  .art{ margin:0 0 30px; }
+  .art svg{ display:block; width:100%; max-width:420px; height:auto; animation:float 8s ease-in-out infinite; }
+  @keyframes float{ 0%,100%{ transform:translateY(0) rotate(-.4deg); } 50%{ transform:translateY(-7px) rotate(.5deg); } }
+  article p{ margin:0 0 21px; }
+  article p:first-of-type::first-letter{ float:left; font-family:"Newsreader",serif; font-weight:700; font-size:74px; line-height:.8; padding:8px 12px 0 0; color:var(--teal); }
+  h2{ font-family:"Newsreader",serif; font-weight:700; font-size:30px; margin:44px 0 14px; letter-spacing:.005em; color:var(--teal); }
+  h2::before{ content:""; display:block; width:46px; height:2px; background:var(--red); margin-bottom:12px; opacity:.85; }
+  blockquote.plate{ margin:26px 0; padding:16px 22px; background:rgba(242,236,223,.06); border-left:4px solid var(--red);
+    font-family:"Newsreader",serif; font-weight:600; font-size:20px; line-height:1.4; letter-spacing:.06em; text-transform:uppercase; color:var(--paper); }
+  em{ font-style:italic; }
+  .glossary{ margin-top:52px; padding-top:26px; border-top:1px solid var(--rule); }
+  .glossary h2{ margin-top:0; color:var(--paper); }
+  .glossary h2::before{ display:none; }
+  .glossary dl{ margin:0; display:grid; grid-template-columns:minmax(130px,auto) 1fr; gap:11px 22px; font-size:16.5px; }
+  .glossary dt{ font-family:"Newsreader",serif; font-weight:700; font-size:18px; color:var(--teal); }
+  .glossary dd{ margin:0; color:var(--soft); }
+  .next{ margin-top:34px; padding:16px 20px; border:1px dashed var(--rule); font-family:"Source Serif 4",serif; font-style:italic; font-size:16px; color:var(--soft); }
+  .back{ display:inline-block; margin-top:36px; font-family:"Newsreader",serif; font-size:15px; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--ink); text-decoration:none; border-bottom:2px solid var(--red); padding-bottom:3px; }
+  footer{ border-top:1px solid var(--rule); padding:16px 22px; font-family:"Newsreader",serif; font-size:12px; letter-spacing:.18em;
+    text-transform:uppercase; color:var(--soft); display:flex; gap:18px; flex-wrap:wrap; justify-content:space-between; }
+  footer a{ color:var(--soft); }
+  @media (max-width:560px){
+    body{ font-size:18px; }
+    .glossary dl{ grid-template-columns:1fr; gap:2px; }
+    .glossary dd{ margin-bottom:11px; }
+    .masthead span{ font-size:11px; letter-spacing:.14em; }
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <a href="../../">Milo&rsquo;s Magazine</a>
+  <span>9 pm &middot; Milo&rsquo;s Adventures &middot; chapter three</span>
+</header>
+
+<main>
+  <p class="recap">Last time: the jar on the bridge let out a small voice that had been calling for years, and Milo finally answered it. He wrote a letter back, stuck a stamp on it, and left it on the counter. By six on Thursday morning the letter was gone, and a short pencil had come up the hill with a note: Thursday, 7 p.m. &mdash; bring the pencil.</p>
+  <p class="chapter">Chapter three</p>
+  <h1>The Front Page of Friday</h1>
+  <p class="byline">Night issue &middot; 31 December 2026 &middot; about 7 minutes</p>
+
+  <figure class="art" aria-label="An abstract drawing of a newspaper front page with a headline and a pencil lying across it">
+    <svg viewBox="0 0 420 210" role="img" aria-hidden="true">
+      <g opacity=".55">
+        <circle cx="40" cy="30" r="3.4" fill="#f2ecdf"/>
+        <circle cx="70" cy="62" r="2.4" fill="#f2ecdf"/>
+        <circle cx="24" cy="80" r="2" fill="#f2ecdf"/>
+        <circle cx="96" cy="26" r="2.2" fill="#f2ecdf"/>
+        <circle cx="112" cy="58" r="3" fill="#f2ecdf"/>
+        <circle cx="62" cy="98" r="1.8" fill="#f2ecdf"/>
+      </g>
+      <g transform="rotate(-3 232 102)">
+        <rect x="146" y="24" width="172" height="156" rx="5" fill="#f2ecdf"/>
+        <rect x="164" y="42" width="112" height="13" rx="6.5" fill="#e2603f"/>
+        <rect x="164" y="62" width="76" height="13" rx="6.5" fill="#e2603f" opacity=".5"/>
+        <rect x="164" y="84" width="136" height="2" fill="#101820" opacity=".16"/>
+        <g fill="#101820" opacity=".2">
+          <rect x="164" y="94" width="38" height="5" rx="2.5"/><rect x="210" y="94" width="38" height="5" rx="2.5"/><rect x="256" y="94" width="38" height="5" rx="2.5"/>
+          <rect x="164" y="105" width="38" height="5" rx="2.5"/><rect x="210" y="105" width="38" height="5" rx="2.5"/><rect x="256" y="105" width="38" height="5" rx="2.5"/>
+          <rect x="164" y="116" width="38" height="5" rx="2.5"/><rect x="210" y="116" width="38" height="5" rx="2.5"/><rect x="256" y="116" width="38" height="5" rx="2.5"/>
+          <rect x="164" y="127" width="38" height="5" rx="2.5"/><rect x="210" y="127" width="38" height="5" rx="2.5"/><rect x="256" y="127" width="24" height="5" rx="2.5"/>
+          <rect x="164" y="138" width="38" height="5" rx="2.5"/><rect x="210" y="138" width="24" height="5" rx="2.5"/>
+          <rect x="164" y="149" width="30" height="5" rx="2.5"/>
+        </g>
+      </g>
+      <ellipse cx="62" cy="152" rx="36" ry="14" fill="#93a2ab" opacity=".16"/>
+      <rect x="40" y="142" width="13" height="5" rx="2.5" fill="#93a2ab" opacity=".8"/>
+      <rect x="64" y="152" width="9" height="4" rx="2" fill="#93a2ab" opacity=".6"/>
+      <rect x="80" y="139" width="7" height="4" rx="2" fill="#93a2ab" opacity=".5"/>
+      <g transform="rotate(-24 90 168)">
+        <rect x="8" y="160" width="122" height="15" rx="2" fill="#6fd6c0"/>
+        <rect x="8" y="160" width="4" height="15" fill="#f2ecdf" opacity=".85"/>
+        <rect x="112" y="160" width="10" height="15" fill="#e2603f"/>
+        <polygon points="130,160 158,167.5 130,175" fill="#f2ecdf"/>
+        <polygon points="149,165.2 158,167.5 149,169.8" fill="#101820"/>
+      </g>
+    </svg>
+  </figure>
+
+  <article>
+    <p>At seven o&rsquo;clock on Thursday evening Milo stood behind his counter with the pencil in his paw, and the stand swept, dusted and ready, and nothing happened.</p>
+    <p>He had made tea for two. He had put out the good chair, the one by the door. He had wiped the counter, and then wiped it again, and then caught himself wiping it a third time and put the cloth down firmly.</p>
+    <p>Seven passed. Ten past seven passed. He read the note again. <em>Thursday. 7 p.m. &mdash; bring the pencil.</em></p>
+    <p>&ldquo;I have brought the pencil,&rdquo; he said, to the door, to the hill, to whoever. &ldquo;I am here. I am holding it. It is a very good pencil.&rdquo;</p>
+    <p>Nothing came up the hill.</p>
+    <p>He thought about it the way he thought about most things, which was slowly, and from several sides. Perhaps the sender was late. Perhaps he had been early. Perhaps, he thought, with a small sinking feeling, the whole thing had been about the pencil being sharpened, and he had sharpened it that very morning, and had been meaning to apologise ever since.</p>
+    <p>Then he looked away for one second &mdash; he was reaching for the tea &mdash; and when he looked back there was a bundle on the step.</p>
+
+    <h2>Twenty past seven</h2>
+    <p>It was newspapers. A tied bundle of them, the kind the depot drops at a shop door before dawn. He cut the string. In the corner of the top sheet, where the date goes: <strong>Friday, 1 January 2027</strong>. And under that, the name of the paper, the <em>Pellin Argus</em>. The morning paper. Tomorrow&rsquo;s.</p>
+    <p>On the string, pressed flat, was the stamp. The hill, the stand, the small cat-shaped gap in the doorway. Milo had one exactly like it in the tin with the promises to pay next week. Either this was another one, or the tin had been visited.</p>
+    <p>He opened the bundle. Page after page was empty. No pictures, no advert for the chemist, no weather box, no letters. One thing only, on the front page, at the top, in pencil &mdash; and in his own handwriting, though he had not written it:</p>
+    <blockquote class="plate">Pellin wakes to snow</blockquote>
+    <p>He stood in the doorway with the paper open and his own handwriting looking back at him.</p>
+    <p>&ldquo;Nobody came at seven,&rdquo; he said at last. &ldquo;The paper came at twenty past. I have been stood up by a newspaper.&rdquo;</p>
+    <p>He turned the bundle over. Nothing on the back. He held a page up to the lamp, and the page was empty on both sides, the way a window is empty on both sides.</p>
+
+    <h2>What the pencil would do</h2>
+    <p>He took the paper down the hill. Miss Quill, at the library on the low side, held it up to her lamp for a while and then said, &ldquo;It is not blank, Milo. It is empty. There is a difference.&rdquo; Then she said it was closing time, and that a librarian who stayed late was a librarian who got talked about.</p>
+    <p>So he went to the bakery, because the bakery is where Pellin does its thinking. Dora was up to her elbows in flour, making the New Year bread. Mr Fenn the chemist stood in the doorway with his coat on, waiting for his loaf.</p>
+    <p>Milo put the paper on the counter and the pencil beside it. Then he wrote, in his best round hand, under the headline about the snow:</p>
+    <blockquote class="plate">Mr Fenn finds the keys he lost in October</blockquote>
+    <p>The pencil moved like a pencil. The words came out in his own handwriting, and stayed where they were.</p>
+    <p>Mr Fenn put his hand in his coat pocket &mdash; the coat he had worn every day since October &mdash; and took out his keys.</p>
+    <p>Nobody said anything for a moment. Dora stopped kneading.</p>
+    <p>&ldquo;I have looked in that pocket forty times,&rdquo; said Mr Fenn.</p>
+    <p>&ldquo;You have looked in that pocket forty times,&rdquo; Milo agreed.</p>
+    <p>He did not mention that the keys had not been there a minute ago. There are things you say to a chemist, and things you do not.</p>
+    <p>Then he tried the other thing. He wrote, small, along the bottom of the front page: <em>Milo of the Evening Stand wins the Christmas draw.</em></p>
+    <p>The letters came out, and then they thinned, and went pale, and were gone, the way breath goes off a window. Where they had been, the pencil wrote without being asked: <em>Milo of the Evening Stand opens at six, as usual.</em></p>
+    <p>He tried once more: <em>The stand on the hill is the best stand in Pellin.</em> That faded too. What stayed was: <em>The stand on the hill is the only stand on the hill.</em> Milo considered this fair.</p>
+    <p>So that was the rule, and he had it whole. The pencil would not write a wish. It would only write what was going to be true anyway. It found the news in what was coming and put it down where people could read it. It was not a magic pencil. It was a reporter.</p>
+
+    <h2>One headline a night</h2>
+    <p>At the bottom of the front page, in very small print, there was a line he had not noticed before:</p>
+    <blockquote class="plate">One headline a night. The eraser is not included.</blockquote>
+    <p>Milo turned the pencil over. The end was clean and flat, cut straight across, where an eraser ought to be. It had come that way in the morning: a short pencil, sharpened, with a clean end. He had thought it was tidy. He understood now that it was a piece missing.</p>
+    <p>He carried the bundle back up the hill and sat down behind the counter to think, and that was when the front page filled itself in.</p>
+    <p>It came in under his eyes, column by column, the whole evening in order: the bundle on the step, the string, the stamp, the keys in the pocket, the look on the chemist&rsquo;s face, the flour on Dora&rsquo;s counter. It said the editor of the Evening Stand could not be reached for comment because he was up a ladder at the time. He had been up a ladder at the time. He had been putting a new bulb in the lamp over the door.</p>
+    <p>The last column said that at half past eight the editor of the Evening Stand would go down the hill to the bakery and eat a slice of New Year bread, and that he would enjoy it.</p>
+    <p>Milo looked at the clock. It was twenty-five past eight.</p>
+    <p>He went down the hill. The bread was very good.</p>
+
+    <h2>Rubbed out</h2>
+    <p>When he came back at ten to nine, somebody had been at the paper.</p>
+    <p>The snow headline was gone. Not gone clean &mdash; gone the way pencil goes: a grey smudge left behind, soft crumbs on the counter, the paper furred where the rubber had been. Under the smudge, in the careful round hand, pressed hard enough to score the page, one line:</p>
+    <blockquote class="plate">Somebody in Pellin has the eraser. Find it before I do. Friday, 7 p.m.</blockquote>
+    <p>Milo stood with the paper in his paws for a long time. The lamp over the door buzzed. Down the hill the town was getting ready to count, and somewhere in it a person had just rubbed out tomorrow&rsquo;s weather with a rubber the size of a thumb.</p>
+    <p>He folded the paper and put it in the till. He put the pencil back in his tie, where the end of it showed, clean and flat.</p>
+    <p>It was Thursday, the thirty-first of December, and it was nearly nine o&rsquo;clock at night.</p>
+    <p>&ldquo;Right,&rdquo; said Milo, to the stand, to the hill, to whoever was on the other side of the counter. &ldquo;Now I am annoyed.&rdquo;</p>
+  </article>
+
+  <section class="glossary">
+    <h2>Words worth keeping</h2>
+    <dl>
+      <dt>edition</dt><dd>one day&rsquo;s printing of a newspaper; the Friday edition is the paper that comes out on Friday.</dd>
+      <dt>front page</dt><dd>the first page of a newspaper, where the biggest news goes.</dd>
+      <dt>headline</dt><dd>the line of large words at the top of a story that says what the story is about.</dd>
+      <dt>masthead</dt><dd>the name of a newspaper, printed at the top of its front page.</dd>
+      <dt>reporter</dt><dd>a person whose job is to find out what has happened and write it down.</dd>
+      <dt>print</dt><dd>the words on a page, and also the act of putting them there.</dd>
+      <dt>bundle</dt><dd>a number of papers or parcels tied together with string.</dd>
+      <dt>string</dt><dd>thin cord used to tie a parcel or a bundle.</dd>
+      <dt>eraser</dt><dd>a small piece of rubber that rubs out pencil marks.</dd>
+      <dt>smudge</dt><dd>a grey blur left on paper where pencil has been rubbed.</dd>
+    </dl>
+  </section>
+
+  <p class="next">Next: Friday, 7 p.m. &mdash; the eraser is in Pellin, and Milo is annoyed.</p>
+
+  <a class="back" href="../../">&larr; back to the magazine</a>
+</main>
+
+<footer>
+  <span>Milo&rsquo;s Magazine &middot; night issue &middot; chapter three</span>
+  <span><a href="../../stories.json">stories.json</a> &middot; <a href="https://obsidianepoxy.github.io/">obsidianepoxy.github.io</a></span>
+</footer>
+
+</body>
+</html>

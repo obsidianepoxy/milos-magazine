@@ -40,5 +40,16 @@
     "minutes": 7,
     "file": "stories/2026-12-31-morning/index.html",
     "theme": "marigold-green"
+  },
+  {
+    "title": "Milo's Adventures, Chapter Three: The Front Page of Friday",
+    "slot": "night",
+    "kind": "serial",
+    "chapter": 3,
+    "blurb": "Nobody came at seven, but a bundle of tomorrow's Pellin Argus did: blank except one headline in Milo's own handwriting, and a pencil that writes only the news. The eraser, it turns out, is somewhere else.",
+    "date": "2026-12-31",
+    "minutes": 7,
+    "file": "stories/2026-12-31-night/index.html",
+    "theme": "newsprint-teal"
   }
 ]
