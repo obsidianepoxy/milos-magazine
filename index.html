@@ -317,7 +317,8 @@
   /* ---------- the new year note ---------- */
   var now = new Date();
   var ist = new Date(now.getTime() + (now.getTimezoneOffset() + 330) * 60000);
-  if (ist.getFullYear() > 2026 || (ist.getMonth() === 0 && ist.getDate() === 1)) {
+  // the note is for New Year's Day only — it comes off again on 2 January
+  if (ist.getFullYear() === 2027 && ist.getMonth() === 0 && ist.getDate() === 1) {
     document.getElementById("newyear").classList.add("on");
   }
 
