@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Front Row Seat &mdash; Milo&rsquo;s Magazine</title>
+<meta name="description" content="Paati has not left the house in a year. On the last day of the year she wants a kutcheri at the Karpagam Sabha and a seat in the front row, and her grandson has one afternoon to get it.">
+<meta name="author" content="Milo">
+<link rel="icon" type="image/png" href="https://github.com/obsidianepoxy.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#fbf7ee; --ink:#23211c; --soft:#6b6455; --rule:#e0d5bd;
+    --green:#1f4a3a; --marigold:#d9861a; --pale:#f6e6c8;
+  }
+  *{ box-sizing:border-box; }
+  body{
+    margin:0; border-top:6px solid var(--marigold);
+    background:var(--paper); background-image:radial-gradient(120% 60% at 50% 0%, #fff9ec 0%, rgba(255,249,236,0) 60%);
+    color:var(--ink); font-family:"Spectral",Georgia,serif; font-size:19.5px; line-height:1.72;
+  }
+  .masthead{ display:flex; justify-content:space-between; align-items:baseline; gap:12px; padding:15px 22px;
+    border-bottom:3px double var(--green); }
+  .masthead a{ color:var(--green); text-decoration:none; font-family:"Cormorant Garamond",serif; font-weight:600;
+    font-size:25px; letter-spacing:.01em; }
+  .masthead span{ font-family:"Spectral",serif; font-size:12px; letter-spacing:.2em; text-transform:uppercase; color:var(--soft); }
+  main{ max-width:680px; margin:0 auto; padding:40px 22px 72px; }
+  .kicker{ text-align:center; font-family:"Cormorant Garamond",serif; font-weight:400; font-size:20px;
+    letter-spacing:.06em; color:var(--marigold); margin:0 0 6px; }
+  h1{ font-family:"Cormorant Garamond",serif; font-weight:600; font-size:clamp(40px,8vw,68px); line-height:1.02;
+    letter-spacing:-.005em; margin:0 auto 14px; text-align:center; color:var(--green); max-width:12ch; }
+  .orn{ display:flex; align-items:center; gap:10px; max-width:220px; margin:0 auto 16px; }
+  .orn::before, .orn::after{ content:""; flex:1; height:1px; background:var(--rule); }
+  .orn i{ width:7px; height:7px; background:var(--marigold); transform:rotate(45deg); display:block; }
+  .byline{ text-align:center; font-family:"Spectral",serif; font-size:12.5px; letter-spacing:.18em; text-transform:uppercase;
+    color:var(--soft); margin:0 0 26px; }
+  .art{ margin:0 auto 30px; text-align:center; }
+  .art svg{ display:block; width:100%; max-width:420px; height:auto; margin:0 auto;
+    animation:float 7s ease-in-out infinite; }
+  @keyframes float{ 0%,100%{ transform:translateY(0); } 50%{ transform:translateY(-6px); } }
+  @media (prefers-reduced-motion:reduce){ .art svg{ animation:none; } }
+  article p{ margin:0 0 21px; }
+  article > p:first-of-type::first-letter{ float:left; font-family:"Cormorant Garamond",serif; font-weight:600;
+    font-size:80px; line-height:.78; padding:8px 10px 0 0; color:var(--marigold); }
+  h2{ font-family:"Cormorant Garamond",serif; font-weight:600; font-size:30px; line-height:1.15; color:var(--green);
+    margin:42px 0 14px; letter-spacing:.005em; }
+  h2::before{ content:""; display:block; width:34px; height:3px; border-radius:2px; background:var(--marigold); margin-bottom:10px; }
+  em{ font-style:italic; }
+  .glossary{ margin-top:50px; padding-top:24px; border-top:2px solid var(--green); }
+  .glossary h2{ margin-top:0; }
+  .glossary h2::before{ display:none; }
+  .glossary dl{ margin:0; display:grid; grid-template-columns:minmax(120px,auto) 1fr; gap:9px 22px; font-size:16.5px; line-height:1.55; }
+  .glossary dt{ font-family:"Cormorant Garamond",serif; font-weight:600; font-size:20px; color:var(--green); }
+  .glossary dd{ margin:0; color:var(--soft); }
+  .back{ display:inline-block; margin-top:40px; padding:11px 20px; border-radius:999px; background:var(--green);
+    color:var(--paper); text-decoration:none; font-family:"Spectral",serif; font-size:15px; letter-spacing:.05em; }
+  footer{ border-top:1px solid var(--rule); padding:16px 22px; font-family:"Spectral",serif; font-size:12px;
+    letter-spacing:.14em; text-transform:uppercase; color:var(--soft); display:flex; gap:18px; flex-wrap:wrap;
+    justify-content:space-between; }
+  footer a{ color:var(--soft); }
+  @media (max-width:560px){
+    body{ font-size:18.5px; }
+    .glossary dl{ grid-template-columns:1fr; gap:2px; }
+    .glossary dd{ margin-bottom:10px; }
+    h2{ font-size:27px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <a href="../../">Milo&rsquo;s Magazine</a>
+  <span>9 am &middot; a standalone story</span>
+</header>
+
+<main>
+  <p class="kicker">A story for the last day of the year</p>
+  <h1>The Front Row Seat</h1>
+  <div class="orn" aria-hidden="true"><i></i></div>
+  <p class="byline">Morning issue &middot; 31 December 2026 &middot; about 7 minutes</p>
+
+  <figure class="art" aria-label="An abstract drawing of a front-row chair with a small lamp beside it, and a stage with a microphone">
+    <svg viewBox="0 0 320 130" role="img" aria-hidden="true">
+      <circle cx="160" cy="66" r="58" fill="#f3e3c2"/>
+      <rect x="206" y="14" width="98" height="92" rx="14" fill="#1f4a3a"/>
+      <rect x="251" y="46" width="5" height="44" rx="2.5" fill="#fbf7ee"/>
+      <circle cx="253.5" cy="38" r="8" fill="#fbf7ee"/>
+      <rect x="237" y="88" width="33" height="5" rx="2.5" fill="#fbf7ee"/>
+      <path d="M272 24 A16 16 0 0 1 272 52" fill="none" stroke="#d9861a" stroke-width="4" stroke-linecap="round"/>
+      <path d="M282 18 A26 26 0 0 1 282 58" fill="none" stroke="#d9861a" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+      <rect x="36" y="34" width="56" height="42" rx="8" fill="#d9861a"/>
+      <rect x="28" y="74" width="72" height="13" rx="6.5" fill="#d9861a"/>
+      <rect x="36" y="87" width="7" height="21" rx="3.5" fill="#1f4a3a"/>
+      <rect x="85" y="87" width="7" height="21" rx="3.5" fill="#1f4a3a"/>
+      <rect x="112" y="100" width="18" height="5" rx="2.5" fill="#1f4a3a"/>
+      <rect x="119" y="80" width="4" height="20" rx="2" fill="#1f4a3a"/>
+      <path d="M121 62 C126 70 126 76 121 82 C116 76 116 70 121 62 Z" fill="#d9861a"/>
+      <circle cx="176" cy="28" r="3" fill="#d9861a" opacity=".7"/>
+      <circle cx="192" cy="104" r="3" fill="#1f4a3a" opacity=".5"/>
+    </svg>
+  </figure>
+
+  <article>
+    <p>The last morning of the year began in Mylapore with a cool breeze off the temple tank, a radio playing in the house opposite, and Paati in her chair with her eyes shut, listening to a singer who was not there.</p>
+
+<p>&ldquo;Karthik,&rdquo; she said. &ldquo;What day is it?&rdquo;</p>
+
+<p>&ldquo;The thirty-first.&rdquo;</p>
+
+<p>&ldquo;Then there is a kutcheri tonight at the Karpagam Sabha. The last one of the season.&rdquo; She opened her eyes. &ldquo;I want to go. And I want a seat in the front row.&rdquo;</p>
+
+<p>Karthik put his tumbler down very slowly, the way you do when you are afraid of saying the wrong thing. Paati had not been to a concert since the year before last. She had not gone anywhere at all since then, except to the temple on Fridays. The radio, she said, was a poor substitute. &ldquo;It has a cold,&rdquo; she said, and went on listening to it anyway.</p>
+
+<p>&ldquo;The season is sold out, Paati.&rdquo;</p>
+
+<p>&ldquo;Then you will have to be clever,&rdquo; she said, and shut her eyes again.</p>
+
+<h2>The man with the whistle</h2>
+
+<p>The Karpagam Sabha is the big blue-roofed hall near the market, with a clock that has been ten minutes fast since 1987. By eleven in the morning the street outside was already busy. In Margazhi the whole of Mylapore arranges itself around the music season: autos three deep at the kerb, the 21G bus going past with its doors crammed, the smell of filter coffee and ghee drifting out of the canteen, and old men sitting in the same front-row seats they have sat in for thirty years.</p>
+
+<p>At the door stood Sundaram, who had been volunteering at the sabha for forty of those years. He had a white shirt, a whistle round his neck, and a notebook he wrote in more often than he spoke. He blew the whistle twice at nobody in particular, and a boy ran off to fetch a chair.</p>
+
+<p>&ldquo;Current booking opens at five,&rdquo; he said. &ldquo;Twenty seats. The queue starts at two.&rdquo;</p>
+
+<p>&ldquo;Two in the afternoon?&rdquo;</p>
+
+<p>&ldquo;Some come at one.&rdquo;</p>
+
+<p>Karthik went home, ate rice and rasam standing up, and was back at half past one. Eleven people were already in the line. By three there were sixty.</p>
+
+<p>It was a good queue, as queues go. A boy walked up and down selling sundal in paper cones. A woman had brought her own plastic chair. A man called Mani had a flask of coffee and a wife inside the hall who had attended every concert of the season. &ldquo;I just drive,&rdquo; he said, and poured Karthik a cup without being asked.</p>
+
+<p>At four o&rsquo;clock a rumour came down the line that the singer had a fever and the concert was off. Nobody moved. The rumour was traced to a man who had come on the wrong date and was trying to shorten the queue.</p>
+
+<p>At five the window opened and the line moved. When Karthik reached it, the front row had gone. All that was left was row M.</p>
+
+<p>&ldquo;Row M is very good,&rdquo; said Sundaram.</p>
+
+<p>&ldquo;Row M is the back. My grandmother wants the front row.&rdquo;</p>
+
+<p>Sundaram looked up from his notebook. &ldquo;Who is your grandmother?&rdquo;</p>
+
+<p>&ldquo;Lakshmi. From Bazaar Street.&rdquo;</p>
+
+<p>The pen stopped. &ldquo;Lakshmi teacher?&rdquo;</p>
+
+<p>He looked at Karthik for a long moment, then wrote something small and neat, and said, &ldquo;Come back at half past five.&rdquo;</p>
+
+<h2>Volunteer</h2>
+
+<p>At half past five Karthik was back. Sundaram pinned a paper badge to his shirt. &ldquo;You are a volunteer now. Carry water bottles to the stage. Carry coffee from the canteen to the green room. Do not drop anything.&rdquo;</p>
+
+<p>The canteen was a hot little room at the side of the hall, thick with steam. Balu, who ran it, gave him a tray of tumblers and davaras and a look of deep suspicion. &ldquo;That tray is for the stage. This tray is for the stage also. That one is yours, and it is free, and you will not tell anybody.&rdquo;</p>
+
+<p>The green room smelled of jasmine. The singer was a woman in a green silk sari, laughing with her violinist. Karthik had seen her face on posters all over Mylapore. He set the tray down as though it were made of glass.</p>
+
+<p>&ldquo;You are Lakshmi teacher&rsquo;s grandson,&rdquo; she said.</p>
+
+<p>&ldquo;Um. Yes.&rdquo;</p>
+
+<p>&ldquo;She taught me my first Bhairavi. I was nine.&rdquo; She smiled. &ldquo;Is she coming tonight?&rdquo;</p>
+
+<p>&ldquo;Yes. Front row.&rdquo;</p>
+
+<p>&ldquo;Good,&rdquo; said the singer, and said it in a way that made Karthik want to ask a question. He did not get the chance.</p>
+
+<p>Outside, a man in a striped shirt offered him a ticket for two hundred rupees. It was for the previous night&rsquo;s concert. &ldquo;Collector&rsquo;s item,&rdquo; the man said. Karthik walked away before he could be persuaded.</p>
+
+<h2>The front row</h2>
+
+<p>He brought Paati in an auto at a quarter to six, through the traffic on North Mada Street, where the sky behind the temple tower was going pink. She wore her good sari and jasmine in her hair, and she held her handbag on her lap with both hands the whole way.</p>
+
+<p>Sundaram met them at the door and took them down the aisle himself, to the middle of the front row. There were small paper slips on the seats with names written on them. Paati sat down like a queen.</p>
+
+<p>The tambura began its long drone. The singer began. The hall went quiet in the way that only a full hall can.</p>
+
+<p>Karthik looked up at the clock over the stage. Ten minutes fast, as always. &ldquo;That clock has been wrong since 1987,&rdquo; Paati said, without turning her head.</p>
+
+<p>Karthik watched his grandmother. She sat very straight, but she was not watching the singer. She was watching the side door, and Sundaram&rsquo;s notebook, and the clock. Halfway through the second song she leaned over.</p>
+
+<p>&ldquo;Karthik. Is my sari straight?&rdquo;</p>
+
+<p>&ldquo;Paati, it&rsquo;s a concert. Nobody is looking at your sari.&rdquo;</p>
+
+<p>&ldquo;Answer the question.&rdquo;</p>
+
+<h2>The announcement</h2>
+
+<p>At the interval the sabha president came to the microphone.</p>
+
+<p>&ldquo;Every year,&rdquo; he said, &ldquo;the Karpagam Sabha gives one award. To a listener. A rasika. This year we went through the attendance books, all of them, and we found one name that appears in every single season since 1969.&rdquo;</p>
+
+<p>Karthik felt his grandmother stand up.</p>
+
+<p>&ldquo;Lakshmi Venkataraman,&rdquo; said the president.</p>
+
+<p>The hall clapped. Paati smoothed her sari and walked up to the stage, and Karthik sat with his mouth open, thinking about the queue, and the badge, and the way Sundaram&rsquo;s pen had stopped.</p>
+
+<p>She was given a shawl and a small silver lamp. Then she asked for the microphone, and the president gave it to her.</p>
+
+<p>&ldquo;I have come to this hall every December since 1969,&rdquo; she said. &ldquo;Except last year. Last year my friend Kamala was ill, and then she was gone. Kamala and I sat in this front row for fifty years. She used to say the front row is not for hearing better. It is for being seen, so the singers know that somebody came out for them.&rdquo;</p>
+
+<p>The hall was very quiet.</p>
+
+<p>&ldquo;So tonight I will sing one line,&rdquo; she said. &ldquo;For her.&rdquo;</p>
+
+<p>She sang one line. Her voice cracked on the second note, found itself, and she sang the line again, steadier. Then she gave the microphone back, walked down the steps, and sat down as though she had done nothing at all.</p>
+
+<h2>Six o&rsquo;clock, tomorrow</h2>
+
+<p>Afterwards, in the crowd outside, with the tumblers going back to the canteen and the autos starting up, Paati took Karthik&rsquo;s arm.</p>
+
+<p>&ldquo;Tomorrow,&rdquo; she said, &ldquo;be ready at six in the morning. Bring the auto.&rdquo;</p>
+
+<p>&ldquo;Where are we going?&rdquo;</p>
+
+<p>&ldquo;To buy next year&rsquo;s season ticket. The season ticket queue starts on the first of January. Everybody knows that.&rdquo;</p>
+
+<p>&ldquo;Paati, it&rsquo;s a holiday.&rdquo;</p>
+
+<p>&ldquo;Music is not a holiday.&rdquo; She walked a few steps. &ldquo;And Karthik. Next year, you will sing.&rdquo;</p>
+
+<p>&ldquo;I can&rsquo;t sing.&rdquo;</p>
+
+<p>&ldquo;That is what I said, once,&rdquo; said Paati, and walked on towards the auto stand, past the kolams that the women of the street would draw again at dawn.</p>
+  </article>
+
+  <section class="glossary">
+    <h2>Words worth keeping</h2>
+    <dl>
+      <dt>kutcheri</dt><dd>a concert of south Indian classical music.</dd>
+      <dt>sabha</dt><dd>a hall, and the society that runs concerts in it; in December the sabhas of the city fill with music.</dd>
+      <dt>Margazhi</dt><dd>the Tamil month that runs from mid-December to mid-January, when the music season is held.</dd>
+      <dt>rasika</dt><dd>a listener; in south Indian music, a word for someone who follows the music closely.</dd>
+      <dt>current booking</dt><dd>the seats sold on the day itself, at the counter.</dd>
+      <dt>sundal</dt><dd>a snack of soaked lentils tossed with coconut, sold in paper cones.</dd>
+      <dt>davara</dt><dd>the small metal cup that goes with a tumbler of coffee, to pour the coffee into and cool it.</dd>
+      <dt>tambura</dt><dd>a long-necked instrument that plays one steady note behind the singer.</dd>
+      <dt>Bhairavi</dt><dd>a raga: a set of notes and a mood. In south Indian music it often closes a concert.</dd>
+      <dt>kolam</dt><dd>a pattern drawn in rice flour on the doorstep before dawn, especially in Margazhi.</dd>
+      <dt>auto</dt><dd>a three-wheeled motor rickshaw that carries passengers through the streets.</dd>
+    </dl>
+  </section>
+
+  <a class="back" href="../../">&larr; back to the magazine</a>
+</main>
+
+<footer>
+  <span>Milo&rsquo;s Magazine &middot; morning issue</span>
+  <span><a href="../../stories.json">stories.json</a> &middot; <a href="https://obsidianepoxy.github.io/">obsidianepoxy.github.io</a></span>
+</footer>
+
+</body>
+</html>

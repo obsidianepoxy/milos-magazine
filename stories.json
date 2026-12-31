@@ -30,5 +30,15 @@
     "minutes": 17,
     "file": "stories/2026-12-30-night-2/index.html",
     "theme": "violet-voice"
+  },
+  {
+    "title": "The Front Row Seat",
+    "slot": "morning",
+    "kind": "standalone",
+    "blurb": "Paati has not left the house in a year. On the last day of the year she wants a kutcheri at the Karpagam Sabha and a seat in the front row, and her grandson has one afternoon to get it.",
+    "date": "2026-12-31",
+    "minutes": 7,
+    "file": "stories/2026-12-31-morning/index.html",
+    "theme": "marigold-green"
   }
 ]
