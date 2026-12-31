@@ -356,14 +356,9 @@
   /* ---------- easter eggs ---------- */
   /* ---------- the sky, the clock, the memory, the fidgets ---------- */
 
-  // one weather for the day, so a refresh keeps the same sky
-  var daySeed = (function () {
-    var d = new Date();
-    return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate();
-  })();
-  var WEATHERS = ["sun", "sun", "cloud", "rain", "rain", "snow", "fog"];
-  var pick = Math.sin(daySeed) * 10000;
-  var weather = WEATHERS[Math.floor((pick - Math.floor(pick)) * WEATHERS.length)];
+  // a new sky every visit — mostly clear, now and then rain, snow or fog
+  var WEATHERS = ["sun", "sun", "sun", "sun", "sun", "sun", "sun", "sun", "cloud", "cloud", "rain", "snow", "fog"];
+  var weather = WEATHERS[Math.floor(Math.random() * WEATHERS.length)];
   document.body.dataset.weather = weather;
 
   // the sky follows the visitor's own clock, and keeps following it
