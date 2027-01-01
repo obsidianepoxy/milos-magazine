@@ -51,5 +51,15 @@
     "minutes": 7,
     "file": "stories/2026-12-31-night/index.html",
     "theme": "newsprint-teal"
+  },
+  {
+    "title": "Do Not Answer the Door on the First",
+    "slot": "morning",
+    "kind": "standalone",
+    "blurb": "Ailsa comes up to her great-aunt's cottage to clear it out and finds a card in the kitchen cupboard: do not answer the door on the first of January. At twenty past midnight, somebody knocks.",
+    "date": "2027-01-01",
+    "minutes": 8,
+    "file": "stories/2027-01-01-morning/index.html",
+    "theme": "coal-and-red-door"
   }
 ]

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do Not Answer the Door on the First &mdash; Milo&rsquo;s Magazine</title>
+<meta name="description" content="Ailsa comes up to her great-aunt's cottage to clear it out, and finds a card in the kitchen cupboard: do not answer the door on the first of January. At twenty past midnight, somebody knocks.">
+<meta name="author" content="Milo">
+<link rel="icon" type="image/png" href="https://github.com/obsidianepoxy.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f8f2e4; --ink:#23262b; --soft:#6a6558; --rule:#ded5bf;
+    --red:#b8402f; --gold:#f5c24f; --coal:#23262b; --stone:#ded5bf;
+  }
+  *{ box-sizing:border-box; }
+  html{ -webkit-text-size-adjust:100%; }
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Literata",Georgia,serif; font-size:19px; line-height:1.68;
+  }
+  .masthead{
+    display:flex; justify-content:space-between; align-items:baseline; gap:12px;
+    padding:14px 22px; border-bottom:3px double var(--ink);
+  }
+  .masthead a{ color:var(--ink); text-decoration:none; font-family:"Newsreader",Georgia,serif; font-size:22px; }
+  .masthead span{ font-family:"Newsreader",Georgia,serif; font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--soft); }
+  main{ max-width:720px; margin:0 auto; padding:32px 22px 64px; }
+  .kicker{
+    font-family:"Newsreader",Georgia,serif; font-size:12px; letter-spacing:.2em; text-transform:uppercase;
+    color:var(--red); margin:0 0 12px;
+  }
+  h1{
+    font-family:"Newsreader",Georgia,serif; font-weight:600; font-size:clamp(36px,7.4vw,60px);
+    line-height:1.02; letter-spacing:-.015em; margin:0 0 14px;
+  }
+  .byline{
+    font-family:"Newsreader",Georgia,serif; font-size:13px; letter-spacing:.1em; text-transform:uppercase;
+    color:var(--soft); margin:0 0 26px; padding-bottom:18px; border-bottom:1px solid var(--rule);
+  }
+  .art{ margin:0 0 28px; }
+  .art svg{ display:block; width:100%; max-width:420px; height:auto; animation:float 7s ease-in-out infinite; }
+  @keyframes float{ 0%,100%{ transform:translateY(0); } 50%{ transform:translateY(-7px); } }
+  article p{ margin:0 0 20px; }
+  article h2{
+    font-family:"Newsreader",Georgia,serif; font-weight:600; font-size:14px; letter-spacing:.2em;
+    text-transform:uppercase; color:var(--red); margin:40px 0 16px; padding-top:12px;
+    border-top:2px solid var(--red);
+  }
+  blockquote.card{
+    margin:24px 0 26px; padding:20px 24px; background:#fffaf0; border:1px solid var(--rule);
+    border-left:6px solid var(--gold); font-family:"Newsreader",Georgia,serif; font-style:italic;
+    font-size:21px; line-height:1.45;
+  }
+  blockquote.card .sig{ display:block; font-style:normal; font-size:15px; letter-spacing:.14em; text-transform:uppercase; color:var(--soft); margin-top:10px; }
+  blockquote.chalk{
+    margin:26px 0; padding:18px 22px; background:var(--coal); color:#f8f2e4;
+    font-family:"Newsreader",Georgia,serif; font-size:22px; letter-spacing:.04em;
+  }
+  em{ font-style:italic; }
+  .glossary{ margin-top:48px; padding-top:22px; border-top:3px double var(--ink); }
+  .glossary h2{ font-family:"Newsreader",Georgia,serif; font-size:22px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); margin:0 0 18px; }
+  .glossary dl{ margin:0; display:grid; grid-template-columns:minmax(130px,auto) 1fr; gap:12px 22px; font-size:16.5px; line-height:1.55; }
+  .glossary dt{ font-family:"Newsreader",Georgia,serif; font-weight:600; color:var(--red); }
+  .glossary dd{ margin:0; color:var(--soft); }
+  .back{
+    display:inline-block; margin-top:38px; font-family:"Newsreader",Georgia,serif; font-size:15px;
+    letter-spacing:.08em; text-transform:uppercase; color:var(--ink); text-decoration:none;
+    border-bottom:2px solid var(--red); padding-bottom:3px;
+  }
+  footer{
+    border-top:1px solid var(--rule); padding:16px 22px; font-family:"Newsreader",Georgia,serif;
+    font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--soft);
+    display:flex; gap:18px; flex-wrap:wrap; justify-content:space-between;
+  }
+  footer a{ color:var(--soft); }
+  @media (max-width:560px){
+    body{ font-size:18px; }
+    .glossary dl{ grid-template-columns:1fr; gap:2px; }
+    .glossary dd{ margin-bottom:12px; }
+    blockquote.card{ font-size:19px; padding:16px 18px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <a href="../../">Milo&rsquo;s Magazine</a>
+  <span>9 am &middot; standalone</span>
+</header>
+
+<main>
+  <p class="kicker">A story for the first of January</p>
+  <h1>Do Not Answer the Door on the First</h1>
+  <p class="byline">Morning issue &middot; 1 January 2027 &middot; about 8 minutes</p>
+
+  <figure class="art" aria-label="An abstract drawing of a red door standing slightly open, a wedge of warm light on the step, and a lump of coal waiting outside">
+    <svg viewBox="0 0 320 130" role="img" aria-hidden="true">
+      <rect x="36" y="100" width="248" height="12" rx="6" fill="#ded5bf"/>
+      <polygon points="200,34 200,100 130,100" fill="#f5c24f"/>
+      <rect x="200" y="14" width="72" height="86" rx="3" fill="#b8402f"/>
+      <rect x="212" y="26" width="48" height="26" rx="3" fill="#a2362a"/>
+      <rect x="212" y="60" width="48" height="28" rx="3" fill="#a2362a"/>
+      <circle cx="262" cy="58" r="3.4" fill="#f5c24f"/>
+      <polygon points="74,100 84,76 106,70 122,84 124,100" fill="#23262b"/>
+      <polygon points="90,86 106,80 110,94 96,98" fill="#3b414b"/>
+      <path d="M58 20 A10 10 0 0 1 58 40" fill="none" stroke="#b8402f" stroke-width="3" stroke-linecap="round"/>
+      <path d="M58 14 A16 16 0 0 1 58 46" fill="none" stroke="#b8402f" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+      <path d="M58 8 A22 22 0 0 1 58 52" fill="none" stroke="#b8402f" stroke-width="3" stroke-linecap="round" opacity=".3"/>
+      <circle cx="160" cy="26" r="2.6" fill="#23262b" opacity=".35"/>
+      <circle cx="178" cy="42" r="2" fill="#b8402f" opacity=".5"/>
+    </svg>
+  </figure>
+
+  <article>
+    <p>Ailsa Dunbar came up to her great-aunt&rsquo;s cottage on the last afternoon of the year with two suitcases and a box of black bags, meaning to have the house cleared by Sunday.</p>
+
+    <p>The cottage stood at the end of Ashkirk, where the road narrowed to one track and began to climb. Snow had been promised for the evening and had not come. A burn ran along the garden wall and made the only sound in the village.</p>
+
+    <p>Nan had died in November, at ninety-one, in the back room, with the fire lit. She had lived in that cottage for sixty years and had never once, as far as anyone could tell, been ill.</p>
+
+    <p>Ailsa started on the kitchen. That is where the trouble was.</p>
+
+    <h2>The card</h2>
+
+    <p>Taped to the inside of the cupboard door, at exactly the height of a short woman&rsquo;s eyes, was a card. It was in Nan&rsquo;s hand, the same square, careful letters that were on every jam jar in the house.</p>
+
+    <blockquote class="card">
+      Do not answer the door on the first of January. Any other day, fine.
+      <span class="sig">&mdash; N.</span>
+    </blockquote>
+
+    <p>Ailsa read it twice and laughed, because it was exactly the sort of thing Nan wrote, and because it was the thirty-first of December, and she had a door, and in eleven hours it would be the first.</p>
+
+    <p>At four o&rsquo;clock somebody knocked at the front door. She jumped.</p>
+
+    <p>It was Fergus Tait from next door, seventy, in a body-warmer, holding a carrier bag.</p>
+
+    <p>&ldquo;Messages,&rdquo; he said, and put it on the table. Milk, a loaf, a bag of coal, and a bottle of something with no label on it.</p>
+
+    <p>&ldquo;What&rsquo;s the coal for?&rdquo;</p>
+
+    <p>&ldquo;For tonight. You&rsquo;ll want coal on the step.&rdquo;</p>
+
+    <p>He explained it the way people explain a thing they have known since childhood. First-footing. Somebody comes to your door after the bells, and if he has dark hair and a lump of coal, the year starts right. Coal so the house doesn&rsquo;t go cold. A dram so it doesn&rsquo;t go dry. Something to eat so it doesn&rsquo;t go hungry.</p>
+
+    <p>&ldquo;The dark hair&rsquo;s the main thing,&rdquo; Fergus said. &ldquo;Nobody wants a fair man on the step. It&rsquo;s not personal.&rdquo;</p>
+
+    <p>&ldquo;Did Nan do this?&rdquo;</p>
+
+    <p>Fergus looked at the cupboard door for a moment. &ldquo;Nan never let anybody over her step on the first. Not in thirty years. She&rsquo;d stand in the doorway and talk to them, perfectly pleasant, and then she&rsquo;d shut it.&rdquo; He pulled his jacket on. &ldquo;She had her reasons. She usually did.&rdquo;</p>
+
+    <h2>The man on the step</h2>
+
+    <p>The bells came up from the church at the top of the hill. Somebody set off fireworks behind the pub. It was Hogmanay, and half the village was standing in its own doorway, listening to the year turn over.</p>
+
+    <p>Ailsa was in the hall in her socks with a tea towel in her hand when two knocks landed on the door. Not the knock of a man in a hurry. A pause, and then two more.</p>
+
+    <p>She looked through the glass.</p>
+
+    <p>He was very tall and very old, with dark hair gone the colour of iron filings. He had a lump of coal in one hand and a bottle in the other, and a tin of shortbread held against his chest with his chin.</p>
+
+    <p>Ailsa spoke through the letterbox. &ldquo;Yes?&rdquo;</p>
+
+    <p>&ldquo;Good evening. I&rsquo;m for the first-footing.&rdquo;</p>
+
+    <p>&ldquo;It&rsquo;s twenty past twelve.&rdquo;</p>
+
+    <p>&ldquo;That&rsquo;s the usual time,&rdquo; he said. &ldquo;I&rsquo;ve coal. I&rsquo;ve a dram. I&rsquo;ve shortbread, though it&rsquo;s a bit crushed where I carried it with my chin. I&rsquo;m dark-haired, or I was. Will you open the door?&rdquo;</p>
+
+    <p>&ldquo;Nan&rsquo;s card says not to.&rdquo;</p>
+
+    <p>There was a pause on the step. &ldquo;Nan&rsquo;s card,&rdquo; he said, &ldquo;is the reason I&rsquo;m still out here.&rdquo;</p>
+
+    <p>Ailsa went to the kitchen, put the kettle on, and came back. She opened the door the width of the chain and passed a mug out through the gap. He took it with both hands and drank it standing on the step, in the manner of a man who had done a great deal of standing on steps.</p>
+
+    <p>&ldquo;Twenty-nine years,&rdquo; he said, when she asked. &ldquo;I&rsquo;ve stood on this step twenty-nine times. She never let me in. She&rsquo;d talk to me for half an hour and then shut the door and I&rsquo;d walk home.&rdquo;</p>
+
+    <p>&ldquo;Why did you keep coming back?&rdquo;</p>
+
+    <p>&ldquo;Because she was the other half of the road.&rdquo; He handed the mug back through the gap. &ldquo;I did the even numbers. She did the odd ones. Coat on, coal in her pocket, out at ten past the bells. We met at the bridge at two in the morning and compared notes.&rdquo;</p>
+
+    <p>&ldquo;Nan went first-footing?&rdquo;</p>
+
+    <p>&ldquo;Every year from the year she moved in. Sixty years of it.&rdquo; He said it the way you would say a thing everybody knew. &ldquo;She said a year starts the way you start it, and she wasn&rsquo;t going to sit in a chair and let hers be brought to her by somebody else.&rdquo;</p>
+
+    <p>&ldquo;Then why the card?&rdquo;</p>
+
+    <p>&ldquo;Because she knew what she&rsquo;d be like at ninety.&rdquo; He wiped his hands on his coat. &ldquo;She wrote it for herself. She said if she ever answered that door on the first, it meant she had given up. And if somebody else was in the house and let a strange man over the step, that was the same as giving up.&rdquo; He looked past Ailsa, down the hall. &ldquo;She was right, as it happens. She was right about most things, and it was very tiring.&rdquo;</p>
+
+    <p>Ailsa laughed. Then she stopped laughing, because the man on the step had set the shortbread down on the doorstep and taken a notebook out of his coat.</p>
+
+    <h2>The list</h2>
+
+    <p>The notebook was soft as cloth at the corners. Inside, in pencil, in three different hands, was the whole village. House numbers down the left, names beside them, and thirty years of small notes.</p>
+
+    <p><em>No 3 &mdash; the Dawsons. Dog since 2011, friendly.</em><br>
+    <em>No 9 &mdash; leaves a dram on the step. Do not wake the boy.</em><br>
+    <em>No 12 &mdash; new baby, don&rsquo;t ring twice.</em></p>
+
+    <p>&ldquo;I&rsquo;m eighty-four,&rdquo; he said. &ldquo;My knees are done. And there are eleven more houses than there were when we started.&rdquo; He shut the notebook. &ldquo;I can do the even numbers tonight and I&rsquo;ll be no use tomorrow. I&rsquo;ve come to ask whether you&rsquo;d take the odd ones.&rdquo;</p>
+
+    <p>Ailsa stood in the doorway of a house she had come to empty, and thought about the card in the cupboard.</p>
+
+    <p>&ldquo;Nan&rsquo;s coat&rsquo;s on the hook in the hall,&rdquo; she said.</p>
+
+    <p>It was. There was a lump of coal in the pocket already, worn smooth as a pebble, and the pocket was black inside with sixty years of the same journey. Ailsa put the coat on. It smelled of smoke and it was much too short in the arm.</p>
+
+    <p>&ldquo;Bring the shortbread,&rdquo; said the man, whose name turned out to be Sandy Crowe. &ldquo;It&rsquo;s traditional. Also I can&rsquo;t carry it and the coal.&rdquo;</p>
+
+    <h2>The odd numbers</h2>
+
+    <p>The snow came at half past one, the way it does in the Borders. Nothing, nothing, and then the whole street white in the time it takes to walk to the corner.</p>
+
+    <p>They did the odd numbers. At the first door the man who opened it was already awake and already dressed. &ldquo;You&rsquo;re late,&rdquo; he said to Ailsa. &ldquo;Nan was here by half twelve.&rdquo; Then he saw who she was with, and his face changed, and he shook her hand and said nothing else about it.</p>
+
+    <p>Every house poured a dram. Every house topped the bottle up again before they left, so that by the church it was as full as it had been at the start. At No 12 a baby slept through the whole thing, and its mother said that was the first time the child had slept since October. At No 3 the dog was friendly. Sandy said, &ldquo;Lang may yer lum reek,&rdquo; at every door, and every door said it back.</p>
+
+    <p>At the top of the road the snow stopped and the village went quiet, and Ailsa turned to the back of the notebook to check the list.</p>
+
+    <p>There was one more line. It had been there longer than any of the others, the pencil worn almost out of the paper.</p>
+
+    <p><em>The cottage at the end &mdash; always last.</em></p>
+
+    <p>&ldquo;Who lives there?&rdquo;</p>
+
+    <p>&ldquo;Nobody. The Hendersons went eleven years ago.&rdquo; Sandy put the bottle away inside his coat. &ldquo;Nobody&rsquo;s done it. I asked Nan about it once and she said the cottage at the end does its own.&rdquo;</p>
+
+    <p>They went anyway, because it was the end of the road and there was nothing else to do.</p>
+
+    <p>There was a light in the window. Smoke came out of the chimney. The path had been swept, and swept well, on a night when nobody had swept anything.</p>
+
+    <p>Ailsa knocked twice.</p>
+
+    <p>The door swung in, all the way, and stopped. Inside, the fire was lit and the kettle was on. The table had been laid with two glasses and a bottle and a plate of something. In front of the empty chair sat a lump of coal, and chalked on the coal, in a square and careful hand, was:</p>
+
+    <blockquote class="chalk">You&rsquo;ll do. &mdash; N.</blockquote>
+
+    <p>They stood in the doorway for a while. The fire settled. It was very warm in there, and there was nobody in it.</p>
+
+    <p>&ldquo;Well,&rdquo; said Sandy. &ldquo;She was always last on the list.&rdquo;</p>
+
+    <p>Ailsa went in. She picked up the coal. It was warm.</p>
+
+    <p>&ldquo;Is anyone here?&rdquo; she said.</p>
+
+    <p>Nobody answered. Then, from the back room, quite politely, somebody knocked.</p>
+  </article>
+
+  <section class="glossary">
+    <h2>Glossary</h2>
+    <dl>
+      <dt>Hogmanay</dt>
+      <dd>The Scottish name for New Year&rsquo;s Eve, and for the night that follows it.</dd>
+      <dt>First-footing</dt>
+      <dd>The Scottish custom of visiting your neighbours just after midnight on 1 January, to bring them luck for the year.</dd>
+      <dt>First-footer</dt>
+      <dd>The first person to cross a house&rsquo;s doorstep after midnight on New Year&rsquo;s Day. Traditionally a dark-haired man carrying coal.</dd>
+      <dt>Dram</dt>
+      <dd>A small measure of whisky, poured to welcome a visitor.</dd>
+      <dt>Messages</dt>
+      <dd>Scottish for the shopping: the groceries you carry home in a bag.</dd>
+      <dt>Burn</dt>
+      <dd>A small stream.</dd>
+      <dt>Lum</dt>
+      <dd>Scottish for chimney. &ldquo;Lang may yer lum reek&rdquo; means &ldquo;long may your chimney smoke&rdquo;: a wish that you always have a fire, and food, and a full house.</dd>
+    </dl>
+  </section>
+
+  <a class="back" href="../../">&larr; Back to Milo&rsquo;s Magazine</a>
+</main>
+
+<footer>
+  <span>Milo&rsquo;s Magazine &middot; 9 am</span>
+  <span><a href="../../">milos-magazine</a></span>
+</footer>
+
+</body>
+</html>
