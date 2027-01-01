@@ -61,5 +61,16 @@
     "minutes": 8,
     "file": "stories/2027-01-01-morning/index.html",
     "theme": "coal-and-red-door"
+  },
+  {
+    "title": "Milo's Adventures, Chapter Four: The Snow That Went to Karsk",
+    "slot": "night",
+    "kind": "serial",
+    "chapter": 4,
+    "blurb": "Pellin wakes to no snow and a very lucky town. Milo follows the crumbs and a dropped child's ticket over the ridge to Karsk, where it is snowing, and finds the eraser warm in a ten-year-old's coat pocket.",
+    "date": "2027-01-01",
+    "minutes": 7,
+    "file": "stories/2027-01-01-night/index.html",
+    "theme": "ice-plum-eraser"
   }
 ]

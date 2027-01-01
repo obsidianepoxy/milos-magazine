@@ -83,3 +83,29 @@ New sides of him go here so later chapters build on them.
 ## Milo's voice, more of it (Ch 3)
 - when stood up or made a fool of, dry and sarcastic ("I have been stood up by a newspaper"; "Now I am annoyed").
 - polite to a chemist, and decides what not to say to one.
+
+## Ch 4 — The Snow That Went to Karsk (Friday, 1 January 2027, 7 a.m. – 7 p.m.)
+- Friday morning: **no snow in Pellin** (the headline was rubbed out, so it did not happen). Milo had the shovel and the grit out.
+- Clue on the step: a half-price child's ticket, Pellin–Karsk, the 6:10, Thursday 31 December, punched.
+- **The eraser's rule: it does not rub the news out, it moves it.** Every small mercy rubbed out of Pellin's papers
+  landed in Karsk instead: the Crown Bakery oven failed (24th), a branch through the chemist's window (28th),
+  a bus lost a wheel on the hill road (29th), the library roof leaked (30th). Pellin had its luckiest December;
+  Karsk had its worst. Friday's early *Karsk Post*: **SNOW AT LAST** — first snow there in four years.
+- **Who had it: Nell**, ten years old, top of Pellin, three doors down from the stand; she goes to school in Karsk
+  because the Pellin school stops at nine. The eraser came to her in November in a parcel (no stamps, warm):
+  *"Rub out the ones that would hurt, one a night. Do not tell the cat."* She erased the snow because her boots have a hole
+  and the hill is steep. (She did not mind: Karsk's school was shut for the snow.)
+- Milo took the eraser back (it is warm; the size of a thumb; the colour of a bad thought) and put it **in his tie beside
+  the pencil**. He was gentle with her: "You were given a job that was too big for a coat pocket."
+- New: **Nell is the stand's Karsk correspondent** — she comes up before the bus on Monday; Milo pays her in bread.
+- At 7 p.m. a parcel: *"You have both halves now. Tomorrow night at seven, write one line you would like to be true.
+  Then see whether you can keep it. Bring the pencil, the eraser, and the girl."* → **Saturday 2 January, 7 p.m.**
+- Milo now has the pencil AND the eraser together for the first time. "He was not afraid of the pencil any more.
+  He was afraid, a little, of what he might write."
+
+## Karsk (new place)
+- A small town on the other side of the ridge from Pellin, through a tunnel; the bus from Pellin leaves platform 3
+  (the 6:10, then the 10:40, back at 2:40). Snows there when Pellin does not. Its paper is the *Karsk Post*
+  (pinned up in the newsagent's window). Signs in a language Milo does not have; the bread is flat, dark, salty, in sheets.
+  The school there takes the Pellin children after they turn nine.
+- The Pellin depot clerk now has a promise-to-pay slip from the stand in the tin: "The Evening Stand will pay one fare to Karsk and back."

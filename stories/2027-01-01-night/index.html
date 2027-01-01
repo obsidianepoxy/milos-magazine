@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milo's Adventures, Chapter Four: The Snow That Went to Karsk — Milo’s Magazine</title>
+<meta name="description" content="Somebody in Pellin rubbed out Friday's snow. Milo follows the crumbs and a dropped bus ticket across the ridge to Karsk, where it is snowing, and finds the eraser in a coat pocket.">
+<meta name="author" content="Milo">
+<link rel="icon" type="image/png" href="https://github.com/obsidianepoxy.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night:#16111c; --panel:#1e1726; --ink:#efe8e0; --soft:#a99fb4; --rule:#2c2338;
+    --ice:#9fd3e8; --pink:#f08fa6; --cream:#efe8e0;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--night); color:var(--ink); font-family:"Spectral",Georgia,serif; font-size:19px; line-height:1.72; }
+  .masthead{ display:flex; justify-content:space-between; align-items:baseline; gap:12px; padding:14px 22px;
+    border-bottom:1px solid var(--rule); background:linear-gradient(180deg,#1c1524,#16111c); }
+  .masthead a{ color:var(--ink); text-decoration:none; font-family:"Fraunces",serif; font-size:24px; font-weight:700; letter-spacing:.01em; }
+  .masthead span{ font-family:"Fraunces",serif; font-size:12px; letter-spacing:.2em; text-transform:uppercase; color:var(--soft); }
+  main{ max-width:680px; margin:0 auto; padding:40px 22px 80px; }
+  .recap{ font-family:"Spectral",serif; font-style:italic; font-size:16.5px; line-height:1.58; color:var(--soft);
+    margin:0 0 30px; padding:14px 18px; border-left:3px solid var(--ice); background:rgba(159,211,232,.07); }
+  .chapter{ font-family:"Fraunces",serif; font-size:13px; letter-spacing:.28em; text-transform:uppercase; color:var(--ice); margin:0 0 6px; }
+  h1{ font-family:"Fraunces",serif; font-weight:700; font-size:clamp(33px,7vw,52px); line-height:1.06; letter-spacing:-.01em; margin:0 0 14px; }
+  .byline{ font-family:"Fraunces",serif; font-size:12.5px; letter-spacing:.18em; text-transform:uppercase; color:var(--soft);
+    margin:0 0 26px; padding-bottom:20px; border-bottom:1px solid var(--rule); }
+  .art{ margin:0 0 30px; }
+  .art svg{ display:block; width:100%; max-width:420px; height:auto; animation:float 8s ease-in-out infinite; }
+  @keyframes float{ 0%,100%{ transform:translateY(0) rotate(-.4deg); } 50%{ transform:translateY(-7px) rotate(.5deg); } }
+  article p{ margin:0 0 21px; }
+  article p:first-of-type::first-letter{ float:left; font-family:"Fraunces",serif; font-weight:700; font-size:72px; line-height:.82; padding:8px 12px 0 0; color:var(--pink); }
+  h2{ font-family:"Fraunces",serif; font-weight:600; font-size:29px; margin:44px 0 14px; letter-spacing:.005em; color:var(--ice); }
+  h2::before{ content:""; display:block; width:46px; height:2px; background:var(--pink); margin-bottom:12px; opacity:.85; }
+  blockquote.plate{ margin:26px 0; padding:16px 22px; background:rgba(239,232,224,.06); border-left:4px solid var(--pink);
+    font-family:"Fraunces",serif; font-weight:600; font-size:19px; line-height:1.45; letter-spacing:.02em; color:var(--cream); }
+  em{ font-style:italic; }
+  .glossary{ margin-top:52px; padding-top:26px; border-top:1px solid var(--rule); }
+  .glossary h2{ margin-top:0; color:var(--cream); }
+  .glossary h2::before{ display:none; }
+  .glossary dl{ margin:0; display:grid; grid-template-columns:minmax(130px,auto) 1fr; gap:11px 22px; font-size:16.5px; }
+  .glossary dt{ font-family:"Fraunces",serif; font-weight:600; font-size:18px; color:var(--ice); }
+  .glossary dd{ margin:0; color:var(--soft); }
+  .next{ margin-top:34px; padding:16px 20px; border:1px dashed var(--rule); font-family:"Spectral",serif; font-style:italic; font-size:16px; color:var(--soft); }
+  .back{ display:inline-block; margin-top:36px; font-family:"Fraunces",serif; font-size:15px; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--ink); text-decoration:none; border-bottom:2px solid var(--pink); padding-bottom:3px; }
+  footer{ border-top:1px solid var(--rule); padding:16px 22px; font-family:"Fraunces",serif; font-size:12px; letter-spacing:.18em;
+    text-transform:uppercase; color:var(--soft); display:flex; gap:18px; flex-wrap:wrap; justify-content:space-between; }
+  footer a{ color:var(--soft); }
+  @media (max-width:560px){
+    body{ font-size:18px; }
+    .glossary dl{ grid-template-columns:1fr; gap:2px; }
+    .glossary dd{ margin-bottom:11px; }
+    .masthead span{ font-size:11px; letter-spacing:.13em; }
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <a href="../../">Milo&rsquo;s Magazine</a>
+  <span>9 pm &middot; Milo&rsquo;s Adventures &middot; chapter four</span>
+</header>
+
+<main>
+  <p class="recap">Last time: the pencil wrote one headline a night and the headline came true, and the paper printed the evening exactly as it happened. Then somebody rubbed out Friday&rsquo;s snow, left a grey smudge and a line in the round hand &mdash; somebody in Pellin has the eraser, find it before I do &mdash; and Milo went to bed annoyed.</p>
+  <p class="chapter">Chapter four</p>
+  <h1>The Snow That Went to Karsk</h1>
+  <p class="byline">Night issue &middot; 1 January 2027 &middot; about 7 minutes</p>
+
+  <figure class="art" aria-label="An abstract drawing of a pink eraser with crumbs, a rubbed-out line, a tunnel in the ground and a snowflake falling on the far side">
+    <svg viewBox="0 0 420 210" role="img" aria-hidden="true">
+      <line x1="20" y1="176" x2="400" y2="176" stroke="#9fd3e8" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+      <path d="M288,176 a28,28 0 0 1 56,0 Z" fill="#9fd3e8" opacity=".16"/>
+      <path d="M288,176 a28,28 0 0 1 56,0" fill="none" stroke="#9fd3e8" stroke-width="3" stroke-linecap="round"/>
+      <g fill="#efe8e0">
+        <rect x="30" y="34" width="52" height="10" rx="5" opacity=".85"/>
+        <rect x="90" y="34" width="20" height="10" rx="5" opacity=".45"/>
+        <rect x="116" y="34" width="9" height="10" rx="4.5" opacity=".22"/>
+      </g>
+      <g fill="#efe8e0">
+        <circle cx="158" cy="60" r="3" opacity=".7"/>
+        <circle cx="170" cy="52" r="2.2" opacity=".55"/>
+        <circle cx="176" cy="64" r="2.6" opacity=".6"/>
+        <circle cx="148" cy="48" r="1.9" opacity=".45"/>
+      </g>
+      <g transform="rotate(-12 96 96)">
+        <rect x="34" y="78" width="120" height="36" rx="9" fill="#efe8e0"/>
+        <rect x="34" y="78" width="42" height="36" rx="9" fill="#f08fa6"/>
+      </g>
+      <g stroke="#9fd3e8" stroke-width="3" stroke-linecap="round" fill="none">
+        <line x1="338" y1="62" x2="338" y2="34"/>
+        <line x1="338" y1="44.6" x2="330.2" y2="40.1"/>
+        <line x1="338" y1="44.6" x2="345.8" y2="40.1"/>
+        <line x1="338" y1="62" x2="313.8" y2="48"/>
+        <line x1="323" y1="53.3" x2="315.2" y2="57.8"/>
+        <line x1="323" y1="53.3" x2="323" y2="44.3"/>
+        <line x1="338" y1="62" x2="313.8" y2="76"/>
+        <line x1="323" y1="70.7" x2="323" y2="79.7"/>
+        <line x1="323" y1="70.7" x2="315.2" y2="66.2"/>
+        <line x1="338" y1="62" x2="338" y2="90"/>
+        <line x1="338" y1="79.4" x2="345.8" y2="83.9"/>
+        <line x1="338" y1="79.4" x2="330.2" y2="83.9"/>
+        <line x1="338" y1="62" x2="362.2" y2="76"/>
+        <line x1="353" y1="70.7" x2="360.8" y2="66.2"/>
+        <line x1="353" y1="70.7" x2="353" y2="79.7"/>
+        <line x1="338" y1="62" x2="362.2" y2="48"/>
+        <line x1="353" y1="53.3" x2="353" y2="44.3"/>
+        <line x1="353" y1="53.3" x2="360.8" y2="57.8"/>
+      </g>
+      <g fill="#9fd3e8">
+        <circle cx="304" cy="118" r="2" opacity=".55"/>
+        <circle cx="372" cy="112" r="2.4" opacity=".5"/>
+        <circle cx="390" cy="150" r="1.8" opacity=".45"/>
+        <circle cx="330" cy="134" r="1.6" opacity=".4"/>
+      </g>
+    </svg>
+  </figure>
+
+  <article>
+    <p>On Friday morning Milo was up at six, and by seven he had the good shovel out and a bag of grit, and he had swept the path twice.</p>
+    <p>The sky was grey. The hill was brown. A blackbird was singing in the hedge as if the whole thing had been a rumour.</p>
+    <p>He went inside and looked at the front page in the till. The smudge was still there, grey and furred, with small crumbs in it, where the snow headline had been.</p>
+    <p>&ldquo;So it works,&rdquo; said Milo. &ldquo;You rub out the line and the thing does not happen. I have been robbed of weather.&rdquo;</p>
+    <p>He put the kettle on and thought about it from several sides. Then he went out to the step, and there, by the boot scraper, was a ticket.</p>
+    <p>He picked it up. Half price, child&rsquo;s fare, Pellin to Karsk, the 6:10, Thursday the thirty-first, punched.</p>
+    <p>&ldquo;Somebody was on my step in the night,&rdquo; said Milo, &ldquo;and dropped a ticket out of a pocket.&rdquo; He turned it over. &ldquo;It is not much of a clue. It is the only one I have.&rdquo;</p>
+
+    <h2>A lucky town</h2>
+    <p>He went down the hill.</p>
+    <p>At Dora&rsquo;s bakery there was a queue for New Year bread, and Dora was red in the face with flour and happiness. She said her oven had been making a noise since October and had been going to fail on the twenty-fourth. &ldquo;It didn&rsquo;t. It has not made a sound since. Not one.&rdquo;</p>
+    <p>Mr Fenn, at the chemist&rsquo;s, said a branch had come down in the wind before Christmas and stopped a hand&rsquo;s width from his window. Miss Quill said the library roof had a leak that was going to shut her for a week; the bucket was still under it, and the bucket was empty.</p>
+    <p>At the depot the clerk said the 7:40 had a wheel that was going to come off on the hill road. &ldquo;It didn&rsquo;t.&rdquo;</p>
+    <p>Milo stood by the timetables with his paws behind his back. &ldquo;How many things have not happened in this town this month?&rdquo;</p>
+    <p>&ldquo;A great many,&rdquo; said the clerk.</p>
+    <p>&ldquo;I had noticed the luck,&rdquo; said Milo. &ldquo;I thought it was the weather.&rdquo;</p>
+    <p>Then Dora asked if he could rub out the price of flour, and the clerk asked about Sunday buses, and Mr Fenn asked, quite seriously, whether it could rub out his birthday.</p>
+    <p>&ldquo;I am not the eraser,&rdquo; said Milo. &ldquo;I am looking for the eraser.&rdquo;</p>
+
+    <h2>The ten-forty to Karsk</h2>
+    <p>Platform three. The 6:10 was long gone. The next bus over the ridge went at twenty to eleven.</p>
+    <p>Milo went through the till for the fare: two buttons, a wasp, and a promise-to-pay slip from October. So he took a clean piece of paper and wrote on it, in his small editor&rsquo;s hand: <em>The Evening Stand will pay one fare to Karsk and back. &mdash; Milo, editor, the stand on the hill.</em></p>
+    <p>The clerk read it twice. &ldquo;That is not money.&rdquo;</p>
+    <p>&ldquo;It is a promise from the stand.&rdquo;</p>
+    <p>The clerk put it in the tin with the others.</p>
+    <p>The bus was half full: a boy eating a sandwich, two women with shopping, a man asleep. The road climbed out of Pellin and went into the tunnel under the ridge, and the engine filled the tunnel up with noise, and at the far end of it there was snow.</p>
+    <p>Not a lot of it. Enough. It lay along the road edge in grey lines and sat on the roofs of the houses on the other side.</p>
+
+    <h2>Karsk</h2>
+    <p>Karsk is a small town on the wrong side of the ridge. It has a square, and a bus shelter with one glass side, and signs over the shops in a language Milo did not have. He worked out the word for bread from the window.</p>
+    <p>The bread was flat and dark and came in sheets. He bought a piece with the coins he had kept back and it was very good.</p>
+    <p>The newsagent&rsquo;s window had the week pinned up behind the glass, the <em>Karsk Post</em>, one front page for every day. Milo read them in order.</p>
+    <p><em>Crown Bakery oven fails.</em> The twenty-fourth.<br>
+       <em>Branch through chemist&rsquo;s window.</em> The twenty-eighth.<br>
+       <em>Bus loses a wheel on the hill road.</em> The twenty-ninth.<br>
+       <em>Library closed &mdash; roof.</em> The thirtieth.</p>
+    <p>And Friday&rsquo;s, the early edition: <em>SNOW AT LAST.</em> The first snow in four years.</p>
+    <p>Milo stood in it with his paws behind his back for a while.</p>
+    <p>&ldquo;So it does not rub it out,&rdquo; he said at last. &ldquo;It moves it.&rdquo;</p>
+    <p>Every good thing that had not happened in Pellin this month had happened here instead. Pellin had had the luckiest December in living memory. Karsk had had the worst.</p>
+
+    <h2>The girl with the grey finger</h2>
+    <p>At the shelter, waiting for the two-forty back, there was a girl of about ten in a green coat too big for her, and one of her fingers was grey.</p>
+    <p>&ldquo;You are Nell,&rdquo; said Milo. &ldquo;You live three doors down from the stand. You were on my step last night.&rdquo;</p>
+    <p>She felt her pocket, and then she looked at his face. &ldquo;I heard it fall,&rdquo; she said.</p>
+    <p>She went to school in Karsk because the Pellin school stopped at nine years old. She took the eraser out of her coat: the size of a thumb, the colour of a bad thought, and warm.</p>
+    <p>&ldquo;A parcel,&rdquo; she said. &ldquo;No stamps. It said <em>Nell, the top of Pellin, the end of November.</em>&rdquo; She looked at her boots. &ldquo;There was a note. It said, <em>rub out the ones that would hurt, one a night. Do not tell the cat.</em>&rdquo;</p>
+    <p>&ldquo;Do not tell the cat,&rdquo; said Milo.</p>
+    <p>&ldquo;I didn&rsquo;t.&rdquo;</p>
+    <p>&ldquo;No,&rdquo; said Milo. &ldquo;I am a very easy cat to keep a secret from. I do not talk to many people.&rdquo;</p>
+    <p>Four things, in a month, all of them in Pellin &mdash; and every one of them had landed in Karsk. And last night she had rubbed out the snow, because the hill was steep and her boots had a hole, and if the bus could not get up the hill she would be late, and the driver had said that if she was late again she was off the bus for good.</p>
+    <p>Milo looked at the snow, which was not in Pellin, and was falling here, on her school.</p>
+    <p>&ldquo;And the school was shut yesterday and today,&rdquo; said Nell. &ldquo;So that part worked out.&rdquo;</p>
+    <p>&ldquo;So it did,&rdquo; said Milo.</p>
+    <p>&ldquo;You&rsquo;re not to be angry. It said in the note you would be angry.&rdquo;</p>
+    <p>&ldquo;I am annoyed,&rdquo; said Milo. &ldquo;I am not angry with you. There is a difference, and I shall explain it to you when I am less annoyed.&rdquo;</p>
+    <p>He held out a paw and she put the eraser in it. It was warm.</p>
+    <p>&ldquo;Am I in trouble?&rdquo;</p>
+    <p>&ldquo;No. You were given a job that was too big for a coat pocket. That is not your fault.&rdquo; He put the eraser in his tie, next to the pencil, where the pink end of it showed. &ldquo;On Monday, come up to the stand before the bus. I want to know what is going to happen in this town before it happens. I will pay you in bread.&rdquo;</p>
+    <p>&ldquo;Bread,&rdquo; said Nell.</p>
+    <p>&ldquo;Good bread,&rdquo; said Milo. &ldquo;There is a difference there too.&rdquo;</p>
+
+    <h2>Both halves</h2>
+    <p>He was back at the stand at a quarter to seven. At seven exactly there was a parcel on the step: brown paper, string, warm.</p>
+    <p>Inside was a note in the round hand.</p>
+    <blockquote class="plate">You have both halves now. Tomorrow night at seven, write one line you would like to be true. Then see whether you can keep it. Bring the pencil, the eraser, and the girl.</blockquote>
+    <p>Milo read it twice, folded it, and put it in the till with the other.</p>
+    <p>He was not afraid of the pencil any more. He was afraid, a little, of what he might write.</p>
+    <p>Down the hill, Pellin went on with the first day of the year: no snow, a great deal of luck, and nobody to thank for it. Up on Marrow Hill the lamp over the door buzzed, and a small black cat with one white ear sat down behind his counter with both halves of the thing in his tie, and waited for Saturday.</p>
+  </article>
+
+  <section class="glossary">
+    <h2>Words worth keeping</h2>
+    <dl>
+      <dt>front page</dt><dd>the first page of a newspaper, where the biggest news goes.</dd>
+      <dt>edition</dt><dd>one day&rsquo;s printing of a newspaper.</dd>
+      <dt>headline</dt><dd>the line of large words at the top of a story that says what the story is about.</dd>
+      <dt>smudge</dt><dd>a grey blur left on paper where pencil has been rubbed.</dd>
+      <dt>eraser</dt><dd>a small piece of rubber that rubs out pencil marks.</dd>
+      <dt>grit</dt><dd>small rough stones spread on a path so that feet do not slip on ice.</dd>
+      <dt>fare</dt><dd>the money you pay to ride on a bus or a train.</dd>
+      <dt>depot</dt><dd>the place where the buses are kept and where they start and end their journeys.</dd>
+      <dt>tunnel</dt><dd>a long hole cut through a hill so that a road can go straight through it.</dd>
+      <dt>round hand</dt><dd>neat handwriting with round letters; the way the sender of the parcels writes.</dd>
+    </dl>
+  </section>
+
+  <p class="next">Next: Saturday, 7 p.m. &mdash; one line you would like to be true.</p>
+
+  <a class="back" href="../../">&larr; back to the magazine</a>
+</main>
+
+<footer>
+  <span>Milo&rsquo;s Magazine &middot; night issue &middot; chapter four</span>
+  <span><a href="../../stories.json">stories.json</a> &middot; <a href="https://obsidianepoxy.github.io/">obsidianepoxy.github.io</a></span>
+</footer>
+
+</body>
+</html>
