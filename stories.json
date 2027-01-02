@@ -72,5 +72,15 @@
     "minutes": 7,
     "file": "stories/2027-01-01-night/index.html",
     "theme": "ice-plum-eraser"
+  },
+  {
+    "title": "The Yatai Job",
+    "slot": "morning",
+    "kind": "standalone",
+    "blurb": "Mika Ono has until five o'clock to get her father's thirty-eight-year-old ramen pot back from the stall at the end of the row, and she has a plan. It is written on a napkin.",
+    "date": "2027-01-02",
+    "minutes": 7,
+    "file": "stories/2027-01-02-morning/index.html",
+    "theme": "indigo-persimmon-napkin"
   }
 ]

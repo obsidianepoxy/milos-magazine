@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Yatai Job &mdash; Milo&rsquo;s Magazine</title>
+<meta name="description" content="Mika Ono has until five o'clock to get her father's thirty-eight-year-old ramen pot back from the stall at the end of the row, and she has a plan. It is written on a napkin.">
+<meta name="author" content="Milo">
+<link rel="icon" type="image/png" href="https://github.com/obsidianepoxy.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f4f0e8; --ink:#1f2733; --soft:#5f6673; --rule:#d9d2c2;
+    --indigo:#27375c; --persim:#d2551f; --tint:#e8e2d4;
+  }
+  *{ box-sizing:border-box; }
+  html{ -webkit-text-size-adjust:100%; }
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Spectral",Georgia,serif; font-size:19px; line-height:1.7;
+  }
+  .masthead{
+    display:flex; justify-content:space-between; align-items:baseline; gap:12px;
+    padding:14px 22px; border-bottom:3px double var(--indigo);
+  }
+  .masthead a{ color:var(--indigo); text-decoration:none; font-family:"Fraunces",Georgia,serif; font-weight:600; font-size:22px; }
+  .masthead span{ font-family:"Fraunces",Georgia,serif; font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--soft); }
+  main{ max-width:720px; margin:0 auto; padding:34px 22px 64px; }
+  .kicker{
+    font-family:"Fraunces",Georgia,serif; font-size:12px; letter-spacing:.2em; text-transform:uppercase;
+    color:var(--persim); margin:0 0 14px;
+  }
+  h1{
+    font-family:"Fraunces",Georgia,serif; font-weight:600; font-size:clamp(38px,7.8vw,62px);
+    line-height:1.0; letter-spacing:-.01em; margin:0 0 16px;
+  }
+  .byline{
+    font-family:"Fraunces",Georgia,serif; font-size:12px; letter-spacing:.12em; text-transform:uppercase;
+    color:var(--soft); margin:0 0 26px; padding-bottom:18px; border-bottom:1px solid var(--rule);
+  }
+  .art{ margin:0 0 30px; }
+  .art svg{ display:block; width:100%; max-width:420px; height:auto; animation:float 6.5s ease-in-out infinite; }
+  @keyframes float{ 0%,100%{ transform:translateY(0); } 50%{ transform:translateY(-7px); } }
+  article p{ margin:0 0 20px; }
+  article h2{
+    font-family:"Fraunces",Georgia,serif; font-weight:600; font-size:14px; letter-spacing:.2em;
+    text-transform:uppercase; color:var(--indigo); margin:42px 0 18px; padding-top:14px;
+    border-top:1px solid var(--rule);
+  }
+  article h2::before{
+    content:""; display:inline-block; width:9px; height:9px; border-radius:50%;
+    background:var(--persim); margin-right:11px; vertical-align:middle;
+  }
+  blockquote.note{
+    margin:24px 0 26px; padding:16px 22px; background:#fbf8f1; border-left:5px solid var(--persim);
+    font-family:"Fraunces",Georgia,serif; font-style:italic; font-size:20px; line-height:1.5;
+  }
+  blockquote.napkin{
+    margin:26px 0 28px; padding:18px 24px 20px; background:#fffdf7;
+    border:2px dashed #cbbf9f; border-radius:3px; max-width:360px;
+    font-family:"Fraunces",Georgia,serif; font-size:16.5px; line-height:1.75; letter-spacing:.01em;
+    transform:rotate(-1.2deg); color:var(--indigo);
+  }
+  blockquote.napkin b{ letter-spacing:.16em; font-size:13px; }
+  em{ font-style:italic; }
+  .glossary{ margin-top:50px; padding-top:24px; border-top:3px double var(--indigo); }
+  .glossary h2{ font-family:"Fraunces",Georgia,serif; font-size:22px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--indigo); margin:0 0 18px; }
+  .glossary dl{ margin:0; display:grid; grid-template-columns:minmax(120px,auto) 1fr; gap:12px 22px; font-size:16.5px; line-height:1.55; }
+  .glossary dt{ font-family:"Fraunces",Georgia,serif; font-weight:600; color:var(--persim); }
+  .glossary dd{ margin:0; color:var(--soft); }
+  .back{
+    display:inline-block; margin-top:40px; font-family:"Fraunces",Georgia,serif; font-size:14px;
+    letter-spacing:.1em; text-transform:uppercase; color:var(--indigo); text-decoration:none;
+    border-bottom:2px solid var(--persim); padding-bottom:3px;
+  }
+  footer{
+    border-top:1px solid var(--rule); padding:16px 22px; font-family:"Fraunces",Georgia,serif;
+    font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--soft);
+    display:flex; gap:18px; flex-wrap:wrap; justify-content:space-between;
+  }
+  footer a{ color:var(--soft); }
+  @media (max-width:560px){
+    body{ font-size:18px; }
+    .glossary dl{ grid-template-columns:1fr; gap:2px; }
+    .glossary dd{ margin-bottom:12px; }
+    blockquote.note{ font-size:19px; padding:14px 18px; }
+    blockquote.napkin{ transform:none; font-size:16px; padding:16px 18px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <a href="../../">Milo&rsquo;s Magazine</a>
+  <span>9 am &middot; standalone</span>
+</header>
+
+<main>
+  <p class="kicker">A caper for the second of January</p>
+  <h1>The Yatai Job</h1>
+  <p class="byline">Morning issue &middot; 2 January 2027 &middot; about 7 minutes</p>
+
+  <figure class="art" aria-label="An abstract drawing of a steaming pot and a bowl on a stall counter, with a red lantern hanging above and the river running below">
+    <svg viewBox="0 0 320 140" role="img" aria-hidden="true">
+      <path d="M18 132 Q28 125 38 132 T58 132 T78 132 T98 132 T118 132 T138 132 T158 132 T178 132 T198 132 T218 132 T238 132 T258 132 T278 132 T298 132" fill="none" stroke="#b9c6da" stroke-width="3" stroke-linecap="round"/>
+      <rect x="52" y="118" width="224" height="6" rx="3" fill="#27375c"/>
+      <path d="M88 84 A34 34 0 0 0 156 84 Z" fill="#27375c"/>
+      <rect x="82" y="79" width="80" height="9" rx="4.5" fill="#27375c"/>
+      <path d="M110 72 C104 62 116 58 110 48 C105 41 113 36 110 28" fill="none" stroke="#d2551f" stroke-width="4" stroke-linecap="round"/>
+      <path d="M132 70 C126 60 138 56 132 46 C127 39 135 34 132 26" fill="none" stroke="#d2551f" stroke-width="4" stroke-linecap="round"/>
+      <path d="M154 72 C148 62 160 58 154 48 C149 41 157 36 154 28" fill="none" stroke="#d2551f" stroke-width="4" stroke-linecap="round"/>
+      <path d="M204 100 A18 18 0 0 0 240 100 Z" fill="#d2551f"/>
+      <rect x="199" y="95" width="46" height="7" rx="3.5" fill="#d2551f"/>
+      <line x1="214" y1="95" x2="242" y2="74" stroke="#27375c" stroke-width="3" stroke-linecap="round"/>
+      <line x1="224" y1="96" x2="250" y2="76" stroke="#27375c" stroke-width="3" stroke-linecap="round"/>
+      <line x1="270" y1="6" x2="270" y2="24" stroke="#27375c" stroke-width="2" stroke-linecap="round"/>
+      <rect x="261" y="22" width="18" height="6" rx="3" fill="#27375c"/>
+      <circle cx="270" cy="44" r="18" fill="#d2551f"/>
+      <rect x="257" y="40" width="26" height="7" rx="3.5" fill="#f4f0e8"/>
+    </svg>
+  </figure>
+
+  <article>
+    <p>Mika Ono found the note at a quarter past one, pinned to the storeroom wall with a bamboo skewer, and she read it four times.</p>
+
+    <blockquote class="note">Thanks for the pot.<br>&mdash; G.</blockquote>
+
+    <p>The hook under the note was empty. The pot had hung there since before she was born: steel, the size of a wheelbarrow tyre, dented on one side and holding thirty-eight years of broth in the metal. An empty hook makes a whole storeroom look robbed.</p>
+
+    <h2>The pot</h2>
+
+    <p>Tanpopo was one of the yatai on the riverbank at Nakasu, in Fukuoka. It was a wooden cart the size of a small kitchen, with a counter, a stove, a curtain and eight stools. Every evening at five the whole row came out and opened for business. Every night at two it was towed away again.</p>
+
+    <p>Her father had cooked at Tanpopo for thirty-one years. This was the first opening night he had missed. He was up at the hospital with his heart in disagreement with the rest of him, and the doctor had used the words <em>no lifting, no standing, no arguing</em>. So Mika was running the stall tonight, alone, for the first time.</p>
+
+    <p>On the phone he had given her three instructions. Open at five. Keep the broth hot. Do not let the noodles go soft.</p>
+
+    <p>He had not mentioned the pot.</p>
+
+    <p>She knew who G was. Goto&rsquo;s stall stood at the end of the row, nearest the bridge, with a red lantern and a sign he had painted himself. He had cooked beside her father for four years in the nineties, then left to open his own place, and the two of them had disagreed about everything since. Rice. Salt. Whether a bowl should be warmed first. The argument about rice had been running since 2019, and neither man meant to be the one who gave in.</p>
+
+    <p>She rang his number. He answered on the second ring.</p>
+
+    <p>&ldquo;Bring the pot back,&rdquo; she said.</p>
+
+    <p>&ldquo;Which pot?&rdquo;</p>
+
+    <p>&ldquo;Don&rsquo;t.&rdquo;</p>
+
+    <p>&ldquo;There&rsquo;s a pot here,&rdquo; said Goto. &ldquo;Lovely old thing. It arrived this morning with a note and a bag of spring onions.&rdquo;</p>
+
+    <p>&ldquo;If you don&rsquo;t bring it back, I&rsquo;m calling the police.&rdquo;</p>
+
+    <p>&ldquo;And telling them what? That a man has your pot?&rdquo;</p>
+
+    <p>She hung up. Then she sat down on the storeroom step with her chin in her hands, because the broth was already made and sitting in two big jars, and the pot was the only thing in Fukuoka it could be heated in. No pot, no five o&rsquo;clock.</p>
+
+    <p>&ldquo;Right,&rdquo; she said.</p>
+
+    <h2>The plan, on a napkin</h2>
+
+    <p>Sota came down from the fish market at two. He was sixteen, he worked his father&rsquo;s counter on Sundays, and he had the great gift of being willing to do a thing before he had thought about it.</p>
+
+    <p>The stalls spent the day in a yard two streets back, behind the fish market, and were wheeled out to the river at half past four. The yard had one gate, one watchman and one cat. The watchman was Mr Sakai, who sat in a glass booth with an electric heater and a radio, listening to recordings of the Hawks&rsquo; summer games because he could not wait until spring. The cat was called President.</p>
+
+    <blockquote class="napkin">
+      <b>THE PLAN</b><br>
+      1. Sota talks to Mr Sakai about baseball.<br>
+      2. Mika gets in and gets the pot.<br>
+      3. President watches the gate.<br>
+      4. Out by half past four.
+    </blockquote>
+
+    <p>&ldquo;What&rsquo;s the circle?&rdquo; asked Mika.</p>
+
+    <p>&ldquo;President. He&rsquo;s the lookout.&rdquo;</p>
+
+    <p>&ldquo;Has he ever looked out?&rdquo;</p>
+
+    <p>&ldquo;Not once,&rdquo; said Sota. &ldquo;But nobody expects anything from a cat. That&rsquo;s what makes him good.&rdquo;</p>
+
+    <p>&ldquo;You don&rsquo;t know anything about baseball.&rdquo;</p>
+
+    <p>&ldquo;I know how to agree,&rdquo; said Sota. &ldquo;It&rsquo;s nearly the same thing.&rdquo;</p>
+
+    <h2>In the yard</h2>
+
+    <p>At a quarter past three the yard was cold and grey and full of stalls under tarpaulins. Mr Sakai&rsquo;s radio was going, faintly, somewhere inside the booth. Sota knocked on the door and said something about the Hawks. Mr Sakai said something about an umpire. Sota said, &ldquo;Absolutely,&rdquo; and the door of the booth closed behind them both.</p>
+
+    <p>Mika walked along the row to the last stall. Ginnan. She lifted the tarpaulin and slipped under the curtain.</p>
+
+    <p>The stove was warm. The pot was on it, clean and dry. On the counter, beside a folded cloth, sat a bowl of ramen with a note propped against it.</p>
+
+    <blockquote class="note">Eat first.<br>&mdash; G.</blockquote>
+
+    <p>&ldquo;Took you long enough,&rdquo; said Goto, from the dark end of the counter.</p>
+
+    <p>He was sitting on a stool with his back against the side of the stall and his arms folded, like a man who had been waiting since lunch.</p>
+
+    <p>Mika did not move. &ldquo;You stole the pot.&rdquo;</p>
+
+    <p>&ldquo;Your father rang me at six this morning,&rdquo; said Goto. &ldquo;He said: Goto, I need you to steal my pot. Then he said: she will come and get it. Let her get as far as the counter.&rdquo;</p>
+
+    <p>&ldquo;Why would he do that?&rdquo;</p>
+
+    <p>&ldquo;Because you wouldn&rsquo;t have come if I had asked you,&rdquo; said Goto. &ldquo;You&rsquo;d have said you didn&rsquo;t need it. And you&rsquo;d have been right. And you&rsquo;d never have seen this.&rdquo;</p>
+
+    <p>He took a notebook out of his apron and put it on the counter.</p>
+
+    <h2>What was in the notebook</h2>
+
+    <p>It was soft at the corners and swollen with old steam. Mika opened it.</p>
+
+    <p>Names. Hundreds of them, in her father&rsquo;s square, careful hand.</p>
+
+    <p><em>Mr Okada &mdash; no spring onion. Wife died in March. Do not ask about the fish.</em><br>
+    <em>The Ito sisters &mdash; two bowls, one kaedama, split the egg.</em><br>
+    <em>Mr Bando &mdash; after the night shift. Talks about the Hawks. Let him.</em><br>
+    <em>Dr Ueda &mdash; comes in at one. Sits where he can see the bridge.</em></p>
+
+    <p>She turned the pages. Some entries were one line and some were a paragraph. A few were dated before she was born. There was a page for the woman who paid for two bowls and ate one, and a page for a boy who had been coming with his father since he was four and now came on his own.</p>
+
+    <p>&ldquo;Thirty-one years,&rdquo; said Goto, &ldquo;and not one recipe in the whole book. He never wrote down an ingredient in his life. He wrote down people. That&rsquo;s the recipe.&rdquo;</p>
+
+    <p>At the bottom of the last page, in her father&rsquo;s hand, was a line dated last week.</p>
+
+    <blockquote class="note">When you get to the end, start a new page.</blockquote>
+
+    <p>Nobody said anything for a while. From the booth the radio came through the tarpaulin, a long way off, a crowd shouting at something that had happened in August.</p>
+
+    <p>&ldquo;Right,&rdquo; said Mika. &ldquo;We&rsquo;ve got an hour and a half to get this pot back on my stove.&rdquo;</p>
+
+    <p>&ldquo;That&rsquo;s the other thing,&rdquo; said Goto. &ldquo;It&rsquo;s heavy.&rdquo;</p>
+
+    <h2>The gate</h2>
+
+    <p>It was heavy. It took three of them to lift it off the stove and onto the hand truck, and one of the three was Sota, who had come back from the booth with two cups of tea and a lifelong understanding of baseball.</p>
+
+    <p>Mr Sakai stood at the gate of the yard with his hands in his pockets and watched them wheel the pot out.</p>
+
+    <p>&ldquo;Evening, Mr Sakai,&rdquo; said Mika.</p>
+
+    <p>&ldquo;Evening.&rdquo;</p>
+
+    <p>He looked at the pot, and at Goto, and at the boy, and he did not say one word about any of it.</p>
+
+    <p>&ldquo;Goto says he&rsquo;ll bring you a bowl at six,&rdquo; Mika said.</p>
+
+    <p>&ldquo;At six,&rdquo; said Mr Sakai. &ldquo;I&rsquo;ll be at the gate.&rdquo;</p>
+
+    <h2>Five o&rsquo;clock</h2>
+
+    <p>At five the row of yatai opened along the river, and Tanpopo opened with the rest. Mika hung the curtain, lit the lantern and set the pot on the stove, and the steam went up into the cold, as it had every night for thirty-one years.</p>
+
+    <p>Goto took the last stool and ordered one bowl, barikata.</p>
+
+    <p>Next to sit down was Mr Okada, whom she had never met. She made his bowl without spring onion, and he looked at it, and then at her, and said, &ldquo;Your father told you.&rdquo;</p>
+
+    <p>&ldquo;Something like that,&rdquo; said Mika.</p>
+
+    <p>By six she had served twenty-two bowls. By seven she had written three new names in the back of the notebook, in her own hand, which was not square and careful yet, but was getting there.</p>
+
+    <p>The last to sit down was a man in a grey coat she had never seen before. He read the menu, which had four things on it, for a long time.</p>
+
+    <p>&ldquo;What&rsquo;s good?&rdquo; he said.</p>
+
+    <p>Mika wiped her hands on her cloth. &ldquo;What do you do all day?&rdquo;</p>
+
+    <p>He looked at her, surprised, and then he laughed and told her.</p>
+
+    <p>She wrote it down.</p>
+  </article>
+
+  <section class="glossary">
+    <h2>Glossary</h2>
+    <dl>
+      <dt>Yatai</dt>
+      <dd>A small food stall on wheels, with a counter and a few stools. Fukuoka has more of them than any other city in Japan.</dd>
+      <dt>Nakasu</dt>
+      <dd>The strip of land between two rivers in the middle of Fukuoka, where the city&rsquo;s best-known yatai stand in a row.</dd>
+      <dt>Noren</dt>
+      <dd>The short cloth curtain hung across the front of a stall or a shop doorway.</dd>
+      <dt>Kaedama</dt>
+      <dd>A second helping of noodles, ordered after you have finished the first and added to the same bowl of broth.</dd>
+      <dt>Barikata</dt>
+      <dd>An order for noodles cooked very firm. In Fukuoka you can ask for your noodles at several levels of softness.</dd>
+      <dt>Hawks</dt>
+      <dd>The Fukuoka SoftBank Hawks, the city&rsquo;s professional baseball team.</dd>
+      <dt>Hand truck</dt>
+      <dd>A small two-wheeled trolley with handles, used to move heavy things.</dd>
+    </dl>
+  </section>
+
+  <a class="back" href="../../">&larr; Back to Milo&rsquo;s Magazine</a>
+</main>
+
+<footer>
+  <span>Milo&rsquo;s Magazine &middot; 9 am</span>
+  <span><a href="../../">milos-magazine</a></span>
+</footer>
+
+</body>
+</html>
