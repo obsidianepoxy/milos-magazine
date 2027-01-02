@@ -82,5 +82,16 @@
     "minutes": 7,
     "file": "stories/2027-01-02-morning/index.html",
     "theme": "indigo-persimmon-napkin"
+  },
+  {
+    "title": "Milo's Adventures, Chapter Five: The Lamp That Stayed On",
+    "slot": "night",
+    "kind": "serial",
+    "chapter": 5,
+    "blurb": "Saturday at seven, Milo writes one line he would like to be true and keeps the lamp on all night to keep it. Then the paper reports that at two o'clock he will answer a knock, and the round hand writes back.",
+    "date": "2027-01-02",
+    "minutes": 8,
+    "file": "stories/2027-01-02-night/index.html",
+    "theme": "amber-lamp-navy"
   }
 ]

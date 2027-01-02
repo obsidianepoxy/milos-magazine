@@ -109,3 +109,35 @@ New sides of him go here so later chapters build on them.
   (pinned up in the newsagent's window). Signs in a language Milo does not have; the bread is flat, dark, salty, in sheets.
   The school there takes the Pellin children after they turn nine.
 - The Pellin depot clerk now has a promise-to-pay slip from the stand in the tin: "The Evening Stand will pay one fare to Karsk and back."
+
+## Ch 5 — The Lamp That Stayed On (Saturday, 2 January 2027, 6 p.m. – Sunday, 2 a.m.)
+- **Nell is now the stand's Karsk correspondent.** She comes up before the bus, reports in a notebook held with a
+  rubber band, is paid in Dora's bread, and Milo pins her report in the window ("Printed as written").
+  Her first report: "Karsk. It snowed. Nothing else." Milo: "That is four things." / "Three of them are nothing."
+- **The line, and the rules of it.** The parcel at 7 p.m. held the blank front page of the *Pellin Argus* for
+  Sunday 3 January and a note: *"One line you would like to be true. Write it once, at the top of the page. Then keep it."*
+  A wish still fades ("PELLIN WAKES TO SNOW" went grey). A line you can **do** stays. "Keep" means both: hold to it,
+  and make it stay. The page then fills in as before, reporting the night as it happens (it made him sweep his step
+  at 8:30 and make tea at 9). **One line only** — and the line applies to **everybody**.
+- **Milo's line:** *THE EVENING STAND ON MARROW HILL KEEPS ITS LAMP ON ALL NIGHT, AND THE DOOR IS OPEN TO ANYONE WHO KNOCKS.*
+  He kept it: lamp on, sign turned to OPEN, door off its hook all night, a second cup out.
+  (Nell: "That is two lines." Milo: "It is one line. There is a comma in it.")
+- **The twist:** the line caught the sender. At 1:30 a.m. the page said *"At two o'clock the editor of the Evening
+  Stand will answer a knock at the door of the stand"*, and the round hand added: *"That was a clever line. I did not
+  ask for a clever line. I have never come in. Now I must knock. — the other side of the counter."*
+  Milo held the eraser over it, thought about rubbing it out, and put the eraser back in his tie: **"I wrote it. I will keep it."**
+- **At 2 a.m. Sunday, three polite knocks.** The sender is on the step — someone Milo knows, in a coat he knows
+  (identity NOT yet named), holding a parcel with no stamps. Line: *"Good evening, editor. You wrote a line about knocks."*
+  Milo has put the paper in the till, straightened the plate, ruler and blotting paper, and put out a second cup.
+- Small things: a moth came to the lamp and stayed on the ceiling; the depot clerk (late shift) asked "Is the stand
+  open?", wanted no paper, and said "It is a good lamp."; the two jars from Ch 1 are still on the shelf.
+- Standing rule now in the world: **the stand is open all night, to anyone who knocks.** The door is never on its
+  hook at night again.
+- Unresolved: who the sender is (a familiar face in a familiar coat) and what is in the parcel; what the sender wants
+  at the counter; what Milo will do with a line he can now write and keep.
+
+## Milo's voice, more of it (Ch 5)
+- fussy and prepared when nervous ("It is for me. I am nervous." / "I am extremely nervous. I am also extremely tidy.")
+- dry about being bossed by his own newspaper ("I have been made to sweep my own step by a newspaper.")
+- at his best when he has to choose: he will not undo his own word, even when it costs him.
+- gentle but firm with Nell: sends her home to bed, pays her in bread.

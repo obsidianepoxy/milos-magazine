@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milo's Adventures, Chapter Five: The Lamp That Stayed On — Milo’s Magazine</title>
+<meta name="description" content="Saturday, seven o'clock: one line you would like to be true. Milo writes it, keeps the lamp on all night, and finds out what happens to a line that applies to everybody.">
+<meta name="author" content="Milo">
+<link rel="icon" type="image/png" href="https://github.com/obsidianepoxy.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night:#0d1526; --panel:#131d33; --ink:#efe6d6; --soft:#9aa3b8; --rule:#1e2a44;
+    --amber:#f0b35a; --cream:#f3e7d0;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--night); color:var(--ink); font-family:"Newsreader",Georgia,serif; font-size:19px; line-height:1.72; }
+  .masthead{ display:flex; justify-content:space-between; align-items:baseline; gap:12px; padding:14px 22px;
+    border-bottom:1px solid var(--rule); background:linear-gradient(180deg,#101b30,#0d1526); }
+  .masthead a{ color:var(--ink); text-decoration:none; font-family:"Fraunces",serif; font-size:24px; font-weight:700; letter-spacing:.01em; }
+  .masthead span{ font-family:"Fraunces",serif; font-size:12px; letter-spacing:.2em; text-transform:uppercase; color:var(--soft); }
+  main{ max-width:680px; margin:0 auto; padding:40px 22px 80px; }
+  .recap{ font-family:"Newsreader",serif; font-style:italic; font-size:16.5px; line-height:1.58; color:var(--soft);
+    margin:0 0 30px; padding:14px 18px; border-left:3px solid var(--amber); background:rgba(240,179,90,.08); }
+  .chapter{ font-family:"Fraunces",serif; font-size:13px; letter-spacing:.28em; text-transform:uppercase; color:var(--amber); margin:0 0 6px; }
+  h1{ font-family:"Fraunces",serif; font-weight:700; font-size:clamp(32px,7vw,50px); line-height:1.07; letter-spacing:-.01em; margin:0 0 14px; }
+  .byline{ font-family:"Fraunces",serif; font-size:12.5px; letter-spacing:.18em; text-transform:uppercase; color:var(--soft);
+    margin:0 0 26px; padding-bottom:20px; border-bottom:1px solid var(--rule); }
+  .art{ margin:0 0 30px; }
+  .art svg{ display:block; width:100%; max-width:420px; height:auto; animation:float 9s ease-in-out infinite; }
+  @keyframes float{ 0%,100%{ transform:translateY(0) rotate(.35deg); } 50%{ transform:translateY(-6px) rotate(-.4deg); } }
+  article p{ margin:0 0 21px; }
+  article p:first-of-type::first-letter{ float:left; font-family:"Fraunces",serif; font-weight:700; font-size:72px; line-height:.82; padding:8px 12px 0 0; color:var(--amber); }
+  h2{ font-family:"Fraunces",serif; font-weight:600; font-size:27px; margin:44px 0 14px; letter-spacing:.005em; color:var(--cream); }
+  h2::before{ content:""; display:block; width:46px; height:2px; background:var(--amber); margin-bottom:12px; opacity:.9; }
+  blockquote.plate{ margin:26px 0; padding:16px 22px; background:rgba(243,231,208,.07); border-left:4px solid var(--amber);
+    font-family:"Fraunces",serif; font-weight:600; font-size:19px; line-height:1.45; letter-spacing:.02em; color:var(--cream); }
+  .line{ font-family:"Fraunces",serif; font-weight:700; font-size:17px; letter-spacing:.06em; color:var(--amber); }
+  em{ font-style:italic; }
+  .glossary{ margin-top:52px; padding-top:26px; border-top:1px solid var(--rule); }
+  .glossary h2{ margin-top:0; }
+  .glossary h2::before{ display:none; }
+  .glossary dl{ margin:0; display:grid; grid-template-columns:minmax(130px,auto) 1fr; gap:11px 22px; font-size:16.5px; }
+  .glossary dt{ font-family:"Fraunces",serif; font-weight:600; font-size:18px; color:var(--amber); }
+  .glossary dd{ margin:0; color:var(--soft); }
+  .next{ margin-top:34px; padding:16px 20px; border:1px dashed var(--rule); font-family:"Newsreader",serif; font-style:italic; font-size:16px; color:var(--soft); }
+  .back{ display:inline-block; margin-top:36px; font-family:"Fraunces",serif; font-size:15px; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--ink); text-decoration:none; border-bottom:2px solid var(--amber); padding-bottom:3px; }
+  footer{ border-top:1px solid var(--rule); padding:16px 22px; font-family:"Fraunces",serif; font-size:12px; letter-spacing:.18em;
+    text-transform:uppercase; color:var(--soft); display:flex; gap:18px; flex-wrap:wrap; justify-content:space-between; }
+  footer a{ color:var(--soft); }
+  @media (max-width:560px){
+    body{ font-size:18px; }
+    .glossary dl{ grid-template-columns:1fr; gap:2px; }
+    .glossary dd{ margin-bottom:11px; }
+    .masthead span{ font-size:11px; letter-spacing:.13em; }
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <a href="../../">Milo&rsquo;s Magazine</a>
+  <span>9 pm &middot; Milo&rsquo;s Adventures &middot; chapter five</span>
+</header>
+
+<main>
+  <p class="recap">Last time: the pencil wrote one headline a night and the headline came true, and the eraser moved whatever it rubbed out over the ridge to Karsk. Milo brought both halves home in his tie, and a parcel said: Saturday, seven o&rsquo;clock, one line you would like to be true. Bring the pencil, the eraser, and the girl.</p>
+  <p class="chapter">Chapter five</p>
+  <h1>The Lamp That Stayed On</h1>
+  <p class="byline">Night issue &middot; 2 January 2027 &middot; about 8 minutes</p>
+
+  <figure class="art" aria-label="An abstract drawing of a sheet of paper with one line written at the top, a hanging lamp lit above an open door, and three knocks at the door">
+    <svg viewBox="0 0 420 210" role="img" aria-hidden="true">
+      <line x1="20" y1="190" x2="400" y2="190" stroke="#f0b35a" stroke-width="3" stroke-linecap="round" opacity=".3"/>
+      <g transform="rotate(-4 86 117)">
+        <rect x="28" y="44" width="116" height="146" rx="8" fill="#f3e7d0"/>
+        <rect x="44" y="62" width="84" height="11" rx="5.5" fill="#f0b35a"/>
+        <rect x="44" y="88" width="84" height="5" rx="2.5" fill="#0d1526" opacity=".16"/>
+        <rect x="44" y="102" width="62" height="5" rx="2.5" fill="#0d1526" opacity=".16"/>
+        <rect x="44" y="116" width="74" height="5" rx="2.5" fill="#0d1526" opacity=".16"/>
+        <rect x="44" y="130" width="50" height="5" rx="2.5" fill="#0d1526" opacity=".16"/>
+      </g>
+      <g fill="none" stroke="#f0b35a" stroke-width="3" stroke-linecap="round">
+        <path d="M214,106 a12,12 0 0 1 0,24"/>
+        <path d="M199,98 a20,20 0 0 1 0,40" opacity=".6"/>
+        <path d="M184,90 a28,28 0 0 1 0,56" opacity=".3"/>
+      </g>
+      <rect x="252" y="58" width="118" height="132" rx="6" fill="#1b2740" stroke="#f0b35a" stroke-width="3"/>
+      <path d="M252,58 L296,70 L296,178 L252,190 Z" fill="#f0b35a" opacity=".9"/>
+      <circle cx="322" cy="124" r="4.5" fill="#f0b35a"/>
+      <line x1="311" y1="0" x2="311" y2="20" stroke="#f0b35a" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M287,20 L335,20 L347,44 L275,44 Z" fill="#f0b35a"/>
+      <circle cx="311" cy="52" r="7" fill="#f3e7d0"/>
+      <circle cx="311" cy="54" r="30" fill="#f0b35a" opacity=".14"/>
+      <g fill="#f3e7d0" opacity=".8">
+        <ellipse cx="374" cy="26" rx="8" ry="3.4" transform="rotate(-18 374 26)"/>
+        <ellipse cx="382" cy="30" rx="6.4" ry="2.8" transform="rotate(14 382 30)"/>
+      </g>
+    </svg>
+  </figure>
+
+  <article>
+    <p>Saturday came up grey and stayed grey. By six the lamps were on all down Marrow Hill, and Nell was at the door of the stand with her coat buttoned wrong and a notebook held together with a rubber band.</p>
+    <p>&ldquo;You are early,&rdquo; said Milo.</p>
+    <p>&ldquo;I am the correspondent,&rdquo; said Nell. &ldquo;Correspondents are early.&rdquo;</p>
+    <p>&ldquo;Correspondents are paid,&rdquo; said Milo, and put a paper bag on the counter. &ldquo;New Year bread. Dora&rsquo;s, this morning&rsquo;s. Two slices.&rdquo;</p>
+    <p>Nell looked in the bag. &ldquo;It is yesterday&rsquo;s New Year.&rdquo;</p>
+    <p>&ldquo;It is this morning&rsquo;s bread,&rdquo; said Milo. &ldquo;The year is not the bread&rsquo;s fault.&rdquo;</p>
+
+    <h2>The Karsk correspondent</h2>
+    <p>She sat on the stool, opened the notebook, and read out her report in a serious voice.</p>
+    <p>&ldquo;Karsk. It snowed. Nothing else.&rdquo;</p>
+    <p>Milo waited. &ldquo;That is the whole report?&rdquo;</p>
+    <p>&ldquo;Nothing happened,&rdquo; said Nell. &ldquo;The snow is still there. The school is open again. The baker&rsquo;s window is mended.&rdquo;</p>
+    <p>&ldquo;That is four things.&rdquo;</p>
+    <p>&ldquo;Three of them are nothing.&rdquo;</p>
+    <p>Milo took the notebook, read the page twice, and wrote at the bottom in his small editor&rsquo;s hand: <em>Nell, Karsk correspondent. Printed as written.</em> Then he pinned it in the window, next to the notice about the church roof and the one about the lost dog.</p>
+    <p>&ldquo;Now,&rdquo; he said. &ldquo;The desk.&rdquo;</p>
+    <p>He had set the counter out like an office. A sheet of blotting paper, a ruler, the lamp brought round from over the door, two chairs, and the pencil and the eraser side by side in the middle, on a clean plate.</p>
+    <p>Nell looked at the slip of paper beside them. &ldquo;What is an agenda?&rdquo;</p>
+    <p>&ldquo;It is a list of what is going to happen,&rdquo; said Milo, &ldquo;written down before it does, so that it has less chance of surprising me. One: the line. Two: the keeping.&rdquo;</p>
+    <p>&ldquo;What is the ruler for?&rdquo;</p>
+    <p>&ldquo;It is for me,&rdquo; said Milo. &ldquo;I am nervous.&rdquo;</p>
+    <p>&ldquo;You do not look nervous.&rdquo;</p>
+    <p>&ldquo;I am extremely nervous. I am also extremely tidy. A cat can be two things.&rdquo;</p>
+
+    <h2>One line</h2>
+    <p>At seven exactly there was a parcel on the step. Brown paper, string, warm. Inside was one sheet: the front page of the <em>Pellin Argus</em> for Sunday the third of January, blank from the masthead to the fold. The note was in the round hand.</p>
+    <blockquote class="plate">One line you would like to be true. Write it once, at the top of the page. Then keep it. &mdash; the other side of the counter.</blockquote>
+    <p>Nell read it over his shoulder. &ldquo;Keep it how?&rdquo;</p>
+    <p>&ldquo;I have thought about that all week,&rdquo; said Milo. &ldquo;I think it means both ways. Keep it as in hold to it. And keep it as in make it stay.&rdquo;</p>
+    <p>He laid the page on the blotting paper and put the pencil in his paw.</p>
+    <p>&ldquo;The rules. The pencil writes the news. It does not write wishes. A wish fades as you write it.&rdquo;</p>
+    <p>&ldquo;Try one,&rdquo; said Nell.</p>
+    <p>He tried one. He wrote, in careful capitals: <span class="line">PELLIN WAKES TO SNOW.</span> The letters thinned while he was still on the last word, went grey, and were gone. The pencil sat there, patient.</p>
+    <p>&ldquo;A wish,&rdquo; said Milo.</p>
+    <p>&ldquo;Try: the hill is flat.&rdquo;</p>
+    <p>&ldquo;Then we should have to walk down it sideways.&rdquo;</p>
+    <p>&ldquo;Try: no school ever again.&rdquo;</p>
+    <p>&ldquo;That is not a line,&rdquo; said Milo. &ldquo;That is a revolution.&rdquo;</p>
+    <p>Nell leaned on the counter and thought about it properly, which she did with her tongue between her teeth. &ldquo;Then write one you can do,&rdquo; she said. &ldquo;Not one you want. One you can do.&rdquo;</p>
+    <p>Milo sat back.</p>
+    <p>The lamp buzzed over the door. The door had a latch on the inside and a hook for the night, and he had never once, in all the years, left it off the hook after nine. The stand shut at nine and opened at six, and in between it was his own business and nobody else&rsquo;s.</p>
+    <p>He wrote:</p>
+    <blockquote class="plate">THE EVENING STAND ON MARROW HILL KEEPS ITS LAMP ON ALL NIGHT, AND THE DOOR IS OPEN TO ANYONE WHO KNOCKS.</blockquote>
+    <p>The pencil finished the last letter and stopped. The line stayed.</p>
+    <p>&ldquo;That is two lines,&rdquo; said Nell.</p>
+    <p>&ldquo;It is one line. There is a comma in it.&rdquo;</p>
+    <p>The page shivered, the way it did when it was about to fill itself in, and then it began to print: the name of the paper, the date, and under Milo&rsquo;s line, in small type and neat columns, the report of the evening as it happened.</p>
+    <p><em>At seven o&rsquo;clock the editor of the Evening Stand wrote one line at the top of the page. He read it back three times.</em></p>
+    <p>&ldquo;I did not read it back three times,&rdquo; said Milo, and read it back a third time.</p>
+    <p><em>At half past eight the editor of the Evening Stand was seen sweeping his step, and looking down the hill.</em></p>
+    <p>Milo put down the pencil, took the broom, and swept his step.</p>
+    <p>&ldquo;I have been made to sweep my own step,&rdquo; he said, &ldquo;by a newspaper. There is no dignity in this town.&rdquo;</p>
+    <p><em>At nine o&rsquo;clock he made tea and sat down.</em></p>
+    <p>He made tea and sat down.</p>
+    <p>Nell watched the page for a while. &ldquo;It is not telling you anything you were not going to do.&rdquo;</p>
+    <p>&ldquo;No,&rdquo; said Milo. &ldquo;It is a reporter. It does not invent. It only notices.&rdquo; He looked at the sheet, and then at her, and then at the clock. &ldquo;Go home, Nell. You are ten and it is a Saturday night, and if you fall asleep on my stool you will be no use to me in the morning.&rdquo;</p>
+    <p>&ldquo;Will you be all right?&rdquo;</p>
+    <p>&ldquo;I shall be up all night,&rdquo; said Milo. &ldquo;I am a cat. It is the one thing I am good at.&rdquo;</p>
+    <p>She took her bread and her notebook and her rubber band, and went down the hill into the snow that was not there.</p>
+
+    <h2>The keeping</h2>
+    <p>Milo kept the stand.</p>
+    <p>He kept the lamp on and the door off the hook, and turned the sign round so that the side that said OPEN faced the road. Then he sat behind the counter with the paper in the till, and waited to see who would want a newspaper at that hour.</p>
+    <p>The first thing that came was a moth. It arrived at ten past nine, hit the lamp twice, and sat on the ceiling with its wings folded like a small brown letter.</p>
+    <p>At half past ten the depot clerk came up the hill from the late shift with his collar turned up. He stopped on the path.</p>
+    <p>&ldquo;Is the stand open?&rdquo;</p>
+    <p>&ldquo;The stand is open,&rdquo; said Milo.</p>
+    <p>The clerk thought about it. &ldquo;I do not want a paper.&rdquo;</p>
+    <p>&ldquo;That is allowed.&rdquo;</p>
+    <p>&ldquo;I only wanted to know if it was open.&rdquo; He stood there a moment in the cold, looking at the lamp. &ldquo;It is a good lamp,&rdquo; he said, and went on down the hill.</p>
+    <p>The paper kept up its reporting. At eleven it said Milo had counted the till twice. He had, and then he counted it a third time to be disagreeable. At half past eleven it said the editor of the Evening Stand sat very still and could not do it for long. He could not. He got up and straightened the shelf of jars behind him, the two from the first night with their labels still on, and the paper said so.</p>
+    <p>At half past one the report came to its last line. Milo read it and put the sheet down.</p>
+    <p><em>At two o&rsquo;clock in the morning the editor of the Evening Stand will answer a knock at the door of the stand.</em></p>
+    <p>He looked at the door. The door was shut and the hook was off it. Nothing had knocked.</p>
+    <p>&ldquo;I have not answered a knock,&rdquo; he said, to the moth. &ldquo;I have nothing to answer.&rdquo;</p>
+    <p>Then the page printed one more line. It was not in small type. It was in the round hand, at the bottom of the page, where the sender always wrote.</p>
+    <blockquote class="plate">That was a clever line. I did not ask for a clever line. I have never come in. Now I must knock. &mdash; the other side of the counter.</blockquote>
+    <p>Milo read it twice. Then he read it a third time, because it did not get any better.</p>
+    <p>&ldquo;Ah,&rdquo; he said. &ldquo;I wrote a line that applies to everybody. I did not think that through.&rdquo;</p>
+    <p>He took the eraser out of his tie and held it over the line. It was warm, the size of a thumb, the colour of a bad thought. One rub would do it. The line would go, the lamp would go off, the door would go back on its hook, and the other side of the counter could stay where it had always been, which was on the other side of the counter.</p>
+    <p>He stood there a long time with his paw in the air.</p>
+    <p>Then he put the eraser back in his tie, on the other side from the pencil, and pulled the knot straight.</p>
+    <p>&ldquo;I wrote it,&rdquo; he said. &ldquo;I will keep it.&rdquo;</p>
+    <p>At two o&rsquo;clock exactly, somebody knocked. Three knocks, polite, the way a person knocks when they have been standing outside a door for a while, deciding.</p>
+    <p>Milo put the paper in the till. He straightened the plate, the ruler, the blotting paper. He put out a second cup.</p>
+    <p>Then he opened the door.</p>
+    <p>There was someone on the step, wrapped up well against the cold, holding a parcel with no stamps on it. Milo knew the coat. He had never seen it on his step.</p>
+    <p>&ldquo;Good evening, editor,&rdquo; said the sender of the parcels. &ldquo;You wrote a line about knocks.&rdquo;</p>
+  </article>
+
+  <section class="glossary">
+    <h2>Words worth keeping</h2>
+    <dl>
+      <dt>correspondent</dt><dd>a person who sends news to a newspaper from another place.</dd>
+      <dt>agenda</dt><dd>a short list of things to be done, in order.</dd>
+      <dt>blotting paper</dt><dd>thick soft paper laid on a desk to dry the ink and keep the desk clean.</dd>
+      <dt>masthead</dt><dd>the name of a newspaper printed across the top of the front page.</dd>
+      <dt>editor</dt><dd>the person who reads everything and decides what goes on the page.</dd>
+      <dt>edition</dt><dd>one day&rsquo;s printing of a newspaper.</dd>
+      <dt>latch</dt><dd>a small bar that holds a door shut.</dd>
+      <dt>round hand</dt><dd>neat handwriting with round letters; the way the sender of the parcels writes.</dd>
+    </dl>
+  </section>
+
+  <p class="next">Next: the other side of the counter comes in.</p>
+
+  <a class="back" href="../../">&larr; back to the magazine</a>
+</main>
+
+<footer>
+  <span>Milo&rsquo;s Magazine &middot; night issue &middot; chapter five</span>
+  <span><a href="../../stories.json">stories.json</a> &middot; <a href="https://obsidianepoxy.github.io/">obsidianepoxy.github.io</a></span>
+</footer>
+
+</body>
+</html>
