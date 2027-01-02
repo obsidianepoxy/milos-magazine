@@ -322,6 +322,20 @@
     document.getElementById("newyear").classList.add("on");
   }
 
+  /* ---------- the shelf hands the wheel on to the page ----------
+     Chrome stops at the edge of the box; when the shelf is at its top or its end,
+     scroll the page ourselves so it carries on the same as in Firefox. */
+  var shelfEl = document.getElementById("shelf");
+  shelfEl.addEventListener("wheel", function (e) {
+    if (e.ctrlKey || e.metaKey) return;
+    var atTop = shelfEl.scrollTop <= 0 && e.deltaY < 0;
+    var atEnd = shelfEl.scrollTop + shelfEl.clientHeight >= shelfEl.scrollHeight - 1 && e.deltaY > 0;
+    if (!atTop && !atEnd) return;
+    var before = window.scrollY;
+    window.scrollBy(0, e.deltaY);
+    if (window.scrollY !== before) e.preventDefault();
+  }, { passive: false });
+
   /* ---------- Milo's eyes follow you ---------- */
   var milo = document.getElementById("milo");
   var pupils = milo.querySelectorAll(".pupils > circle");
